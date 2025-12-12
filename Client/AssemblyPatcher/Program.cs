@@ -1,8 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.IO;
+using Mono.Cecil;
 
 namespace AssemblyPatcher
 {
@@ -10,6 +8,40 @@ namespace AssemblyPatcher
     {
         static void Main(string[] args)
         {
+            if (args.Length < 3)
+            {
+                var executable = AppDomain.CurrentDomain.FriendlyName;
+
+                Console.WriteLine(
+                    $"Usage: {executable} <inputPath:string> <outputPath:string> <otherAssemblyName:string>"
+                );
+
+                return;
+            }
+
+            string inputPath = args[0];
+            string outputPath = args[1];
+            string otherAssemblyName = args[2];
+
+            var assemblyResolver = new DefaultAssemblyResolver();
+            assemblyResolver.AddSearchDirectory(Path.GetDirectoryName(inputPath));
+
+            var readerParameters = new ReaderParameters() { AssemblyResolver = assemblyResolver };
+
+            var assembly = AssemblyDefinition.ReadAssembly(inputPath, readerParameters);
+
+            var command = new AddVisibilityAttributeCommand(otherAssemblyName);
+
+            if (command.Execute(assembly))
+            {
+                assembly.Write(outputPath);
+
+                Console.WriteLine("Added attribute and written to disk");
+            }
+            else
+            {
+                Console.WriteLine("Attribute already exists, modification is not required");
+            }
         }
     }
 }
