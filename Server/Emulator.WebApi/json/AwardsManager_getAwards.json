@@ -1,0 +1,418 @@
+[
+  {
+    "name": "alphaTester",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_alphatester.png",
+    "awards": [
+      {
+        "description_ru": "Альфа тестер",
+        "description_en": "Alpha tester"
+      }
+    ]
+  },
+  {
+    "name": "betaTester",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_betatester.png",
+    "awards": [
+      {
+        "description_ru": "Бета тестер",
+        "description_en": "Beta tester"
+      }
+    ]
+  },
+  {
+    "name": "thanks",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_appretitation.png",
+    "awards": [
+      {
+        "description_ru": "Особая благодарность от разработчиков",
+        "description_en": "Special thanks from developers"
+      }
+    ]
+  },
+  {
+    "name": "blackDivision",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_bd.png",
+    "awards": [
+      {
+        "description_ru": "Блэк Дивижэн",
+        "description_en": "Black Division"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop1",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top1.png",
+    "awards": [
+      {
+        "description_ru": "Топ 1 первого сезона",
+        "description_en": "Top 1 first season"
+      },
+      {
+        "description_ru": "Сезон 2 Топ 1",
+        "description_en": "Season 2 Top 1"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop2",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top2.png",
+    "awards": [
+      {
+        "description_ru": "Топ 2 первого сезона",
+        "description_en": "Top 2 first season"
+      },
+      {
+        "description_ru": "Сезон 2 Топ 2",
+        "description_en": "Season 2 Top 2"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop3",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top3.png",
+    "awards": [
+      {
+        "description_ru": "Топ 3 первого сезона",
+        "description_en": "Top 3 first season"
+      },
+      {
+        "description_ru": "Сезон 2 Топ 3",
+        "description_en": "Season 2 Top 3"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop10",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top10.png",
+    "awards": [
+      {
+        "description_ru": "Топ 10 первого сезона",
+        "description_en": "Top 10 first season"
+      },
+      {
+        "description_ru": "Сезон 2 Топ 10",
+        "description_en": "Season 2 Top 10"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop50",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top50.png",
+    "awards": [
+      {
+        "description_ru": "Топ 50 первого сезона",
+        "description_en": "Top 50 first season"
+      },
+      {
+        "description_ru": "Сезон 2 Топ 50",
+        "description_en": "Season 2 Top 50"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop100",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top100.png",
+    "awards": [
+      {
+        "description_ru": "Топ 100 первого сезона",
+        "description_en": "Top 100 first season"
+      },
+      {
+        "description_ru": "Сезон 2 Топ 100",
+        "description_en": "Season 2 Top 100"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop300",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top300.png",
+    "awards": [
+      {
+        "description_ru": "Топ 300 первого сезона",
+        "description_en": "Top 300 first season"
+      },
+      {
+        "description_ru": "Сезон 2 Топ 300",
+        "description_en": "Season 2 Top 300"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop1hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top1hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 1 хардкор первого сезона",
+        "description_en": "Top 1 hardcore first season"
+      },
+      {
+        "description_ru": "Сезон 2 хардкор Топ 1",
+        "description_en": "Season 2hardcore Top 1"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop2hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top2hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 2 хардкор первого сезона",
+        "description_en": "Top 2 hardcore first season"
+      },
+      {
+        "description_ru": "Сезон 2 хардкор Топ 2",
+        "description_en": "Season 2hardcore Top 2"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop3hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top3hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 3 хардкор первого сезона",
+        "description_en": "Top 3 hardcore first season"
+      },
+      {
+        "description_ru": "Сезон 2 хардкор Топ 3",
+        "description_en": "Season 2hardcore Top 3"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop10hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top10hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 10 хардкор первого сезона",
+        "description_en": "Top 10 hardcore first season"
+      },
+      {
+        "description_ru": "Сезон 2 хардкор Топ 10",
+        "description_en": "Season 2hardcore Top 10"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop50hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top50hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 50 хардкор первого сезона",
+        "description_en": "Top 50 hardcore first season"
+      },
+      {
+        "description_ru": "Сезон 2 хардкор Топ 50",
+        "description_en": "Season 2hardcore Top 50"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop100hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top100hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 100 хардкор первого сезона",
+        "description_en": "Top 100 hardcore first season"
+      },
+      {
+        "description_ru": "Сезон 2 хардкор Топ 100",
+        "description_en": "Season 2hardcore Top 100"
+      }
+    ]
+  },
+  {
+    "name": "seasonTop300hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_top300hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 300 хардкор первого сезона",
+        "description_en": "Top 300 hardcore first season"
+      },
+      {
+        "description_ru": "Сезон 2 хардкор Топ 300",
+        "description_en": "Season 2hardcore Top 300"
+      }
+    ]
+  },
+  {
+    "name": "TestSeasonTop10",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/test-2017-gold.png",
+    "awards": [
+      {
+        "description_ru": "Топ 10 тестового сезона",
+        "description_en": "Top 10 test season"
+      }
+    ]
+  },
+  {
+    "name": "TestSeasonTop100",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/test-2017-silver.png",
+    "awards": [
+      {
+        "description_ru": "Топ 100 тестового сезона",
+        "description_en": "Top 100 test season"
+      }
+    ]
+  },
+  {
+    "name": "TestSeasonTop300",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/test-2017-bronze.png",
+    "awards": [
+      {
+        "description_ru": "Топ 300 тестового сезона",
+        "description_en": "Top 300 test season"
+      }
+    ]
+  },
+  {
+    "name": "developer",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_developer.png",
+    "awards": [
+      {
+        "description_ru": "Разработчик",
+        "description_en": "Developer"
+      }
+    ]
+  },
+  {
+    "name": "season2Top1",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top1.png",
+    "awards": [
+      {
+        "description_ru": "Топ 1 второго сезона",
+        "description_en": "Top 1 second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top2",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top2.png",
+    "awards": [
+      {
+        "description_ru": "Топ 2 второго сезона",
+        "description_en": "Top 2 second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top3",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top3.png",
+    "awards": [
+      {
+        "description_ru": "Топ 3 второго сезона",
+        "description_en": "Top 3 second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top10",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top10.png",
+    "awards": [
+      {
+        "description_ru": "Топ 10 второго сезона",
+        "description_en": "Top 10 second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top50",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top50.png",
+    "awards": [
+      {
+        "description_ru": "Топ 50 второго сезона",
+        "description_en": "Top 50 second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top100",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top100.png",
+    "awards": [
+      {
+        "description_ru": "Топ 100 второго сезона",
+        "description_en": "Top 100 second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top300",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top300.png",
+    "awards": [
+      {
+        "description_ru": "Топ 300 второго сезона",
+        "description_en": "Top 300 second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top1hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top1hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 1 хардкор второго сезона",
+        "description_en": "Top 1 hardcore second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top2hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top2hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 2 хардкор второго сезона",
+        "description_en": "Top 2 hardcore second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top3hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top3hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 3 хардкор второго сезона",
+        "description_en": "Top 3 hardcore second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top10hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top10hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 10 хардкор второго сезона",
+        "description_en": "Top 10 hardcore second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top50hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top50hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 50 хардкор второго сезона",
+        "description_en": "Top 50 hardcore second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top100hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top100hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 100 хардкор второго сезона",
+        "description_en": "Top 100 hardcore second season"
+      }
+    ]
+  },
+  {
+    "name": "season2Top300hc",
+    "url": "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top300hc.png",
+    "awards": [
+      {
+        "description_ru": "Топ 300 хардкор второго сезона",
+        "description_en": "Top 300 hardcore second season"
+      }
+    ]
+  }
+]
