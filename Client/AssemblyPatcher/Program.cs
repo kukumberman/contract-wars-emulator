@@ -8,12 +8,12 @@ namespace AssemblyPatcher
     {
         static void Main(string[] args)
         {
-            if (args.Length < 3)
+            if (args.Length < 4)
             {
                 var executable = AppDomain.CurrentDomain.FriendlyName;
 
                 Console.WriteLine(
-                    $"Usage: {executable} <inputPath:string> <outputPath:string> <otherAssemblyName:string>"
+                    $"Usage: {executable} <inputPath:string> <outputPath:string> <otherAssemblyName:string> <databaseIP:string>"
                 );
 
                 return;
@@ -22,6 +22,7 @@ namespace AssemblyPatcher
             string inputPath = args[0];
             string outputPath = args[1];
             string otherAssemblyName = args[2];
+            string databaseIP = args[3];
 
             var assemblyResolver = new DefaultAssemblyResolver();
             assemblyResolver.AddSearchDirectory(Path.GetDirectoryName(inputPath));
@@ -29,6 +30,8 @@ namespace AssemblyPatcher
             var readerParameters = new ReaderParameters() { AssemblyResolver = assemblyResolver };
 
             var assembly = AssemblyDefinition.ReadAssembly(inputPath, readerParameters);
+
+            new UseLocalHostCommand(databaseIP).Execute(assembly);
 
             var command = new AddVisibilityAttributeCommand(otherAssemblyName);
 
