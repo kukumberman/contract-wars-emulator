@@ -20,20 +20,11 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.Use(
-    async (context, next) =>
-    {
-        var request = context.Request;
-        var fullUrl = $"{request.Scheme}://{request.Host}{request.Path}{request.QueryString}";
-
-        await next(context);
-
-        Console.WriteLine($"{context.Response.StatusCode} {request.Method} {fullUrl}");
-    }
-);
+app.UseMiddleware<CustomRequestLoggingMiddleware>();
 
 app.MapGet("/", () => "Hello World");
 
 app.MapJsonPlaceholderRoutes();
+app.MapExampleQueryDeserialization();
 
 app.Run();

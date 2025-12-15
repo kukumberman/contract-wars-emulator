@@ -2,7 +2,9 @@
 
 public static class EndpointExtensions
 {
-    public static void MapJsonPlaceholderRoutes(this IEndpointRouteBuilder endpoints)
+    public static IEndpointRouteBuilder MapJsonPlaceholderRoutes(
+        this IEndpointRouteBuilder endpoints
+    )
     {
         endpoints.MapPost(
             "/",
@@ -57,5 +59,34 @@ public static class EndpointExtensions
                 return Results.NotFound();
             }
         );
+
+        return endpoints;
     }
+
+    public static IEndpointRouteBuilder MapExampleQueryDeserialization(
+        this IEndpointRouteBuilder endpoints
+    )
+    {
+        endpoints.MapGet(
+            "/ExampleQueryDeserialization-1",
+            ([AsParameters] ExampleParameters args) => Results.Ok(args)
+        );
+
+        endpoints.MapGet(
+            "/ExampleQueryDeserialization-2",
+            (HttpContext context) =>
+            {
+                var instance = context.Request.Query.DeserializeObject(typeof(ExampleParameters));
+                return Results.Ok(instance);
+            }
+        );
+
+        return endpoints;
+    }
+}
+
+public sealed class ExampleParameters
+{
+    public int Id { get; set; }
+    public required string Name { get; set; }
 }

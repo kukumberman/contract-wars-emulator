@@ -1,7 +1,13 @@
+using System.Text.Json;
 using System.Text.Json.Nodes;
 
 internal class JsonPlaceholder
 {
+    private readonly JsonSerializerOptions _jsonOptions = new JsonSerializerOptions()
+    {
+        ReadCommentHandling = JsonCommentHandling.Skip
+    };
+
     private readonly IHostEnvironment _environment;
 
     public JsonPlaceholder(IHostEnvironment environment)
@@ -15,7 +21,7 @@ internal class JsonPlaceholder
 
         var json = File.ReadAllText(path);
 
-        var jsonObject = JsonNode.Parse(json);
+        var jsonObject = JsonSerializer.Deserialize<JsonObject>(json, _jsonOptions);
 
         return Results.Ok(jsonObject);
     }
