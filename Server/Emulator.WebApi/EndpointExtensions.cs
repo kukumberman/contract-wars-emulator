@@ -60,6 +60,22 @@ public static class EndpointExtensions
             }
         );
 
+        endpoints.MapPost(
+            "/clans.php",
+            (HttpContext context, JsonPlaceholder jsonPlaceholder) =>
+            {
+                if (context.Request.Query.TryGetValue("action", out var action))
+                {
+                    if (Data.mapPostClans.TryGetValue(action.ToString(), out var filename))
+                    {
+                        return jsonPlaceholder.RespondWithJson(filename);
+                    }
+                }
+
+                return Results.NotFound();
+            }
+        );
+
         return endpoints;
     }
 

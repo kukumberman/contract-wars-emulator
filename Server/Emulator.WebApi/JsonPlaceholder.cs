@@ -21,7 +21,7 @@ internal class JsonPlaceholder
 
         var json = File.ReadAllText(path);
 
-        var jsonObject = JsonSerializer.Deserialize<JsonObject>(json, _jsonOptions);
+        var jsonObject = JsonSerializer.Deserialize<JsonNode>(json, _jsonOptions);
 
         return Results.Ok(jsonObject);
     }

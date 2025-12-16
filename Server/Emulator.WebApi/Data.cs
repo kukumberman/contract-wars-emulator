@@ -87,7 +87,7 @@ public class Data
         // ?q=setting/getBankPackages&lang=En&platform=standalone
         { "setting/getAchievementsEn", "setting/getAchievementsEn" },
         { "setting/getAchievementsRu", "setting/getAchievementsRu" },
-        { "setting/getBankPackages", "setting/getBankPackages" },
+        { "setting/getBankPackages", "setting/getBankPackagesEn" },
         { "setting/getBoxesEn", "setting/getBoxesEn" },
         { "setting/getBoxesRu", "setting/getBoxesRu" },
         { "setting/getClanSkillsEn", "setting/getClanSkillsEn" },
