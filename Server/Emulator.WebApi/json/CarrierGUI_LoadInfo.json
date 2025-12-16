@@ -1,0 +1,1467 @@
+{
+  "data": {
+    "social_id": "561184509532",
+    "username": "RENTGENOLOG",
+    "currentXP": 55439537.67,
+    "killCount": 120111,
+    "deathCount": 162812,
+    "winCount": 2628,
+    "lossCount": 6308,
+    "nickname_color": "FFFFFF",
+    "cr": 10598639,
+    "gp": 282,
+    "sp": 98,
+    "bg": 0,
+    "permission": 0,
+    "repa": 1014604,
+    "clanID": 13060,
+    "clanRank": 0,
+    "awards": {
+      "17": [
+        1
+      ],
+      "35": [
+        0
+      ]
+    },
+    "banned": 0,
+    "unlockedSets": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "weapons": [
+      {
+        "id": 0,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": -77,
+        "wtaskSelected": false
+      },
+      {
+        "id": 1,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.8000316619873,
+        "wtaskCurrent": 7,
+        "wtaskSelected": false
+      },
+      {
+        "id": 2,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 15,
+        "wtaskSelected": false,
+        "market_amount": 326
+      },
+      {
+        "id": 3,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.14861559867859,
+        "wtaskCurrent": 45,
+        "wtaskSelected": false
+      },
+      {
+        "id": 4,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.94969534873962,
+        "wtaskCurrent": 5,
+        "wtaskSelected": false
+      },
+      {
+        "id": 5,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.44797706604004,
+        "wtaskCurrent": 35,
+        "wtaskSelected": false
+      },
+      {
+        "id": 6,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": -77,
+        "wtaskCurrent": 15,
+        "wtaskSelected": false,
+        "isSocial": true
+      },
+      {
+        "id": 7,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.9499409198761,
+        "wtaskCurrent": 50,
+        "wtaskSelected": false
+      },
+      {
+        "id": 8,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.25004148483276,
+        "wtaskCurrent": 10,
+        "wtaskSelected": false
+      },
+      {
+        "id": 9,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 70,
+        "wtaskSelected": false,
+        "market_amount": 0
+      },
+      {
+        "id": 10,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.24645018577576,
+        "wtaskCurrent": 30,
+        "wtaskSelected": false
+      },
+      {
+        "id": 11,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.34946894645691,
+        "wtaskCurrent": 70,
+        "wtaskSelected": false
+      },
+      {
+        "id": 12,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.55205988883972,
+        "wtaskCurrent": 4,
+        "wtaskSelected": false
+      },
+      {
+        "id": 13,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "wtaskSelected": false,
+        "market_amount": 88
+      },
+      {
+        "id": 14,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 1,
+        "wtaskSelected": false,
+        "market_amount": 329
+      },
+      {
+        "id": 15,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "wtaskSelected": false,
+        "market_amount": 301
+      },
+      {
+        "id": 16,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.75014758110046,
+        "wtaskCurrent": 100,
+        "wtaskSelected": false
+      },
+      {
+        "id": 17,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "wtaskSelected": false,
+        "market_amount": 196
+      },
+      {
+        "id": 18,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.54534435272217,
+        "wtaskCurrent": 5,
+        "wtaskSelected": false
+      },
+      {
+        "id": 19,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.19710540771484,
+        "wtaskCurrent": 70,
+        "wtaskSelected": false
+      },
+      {
+        "id": 20,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "wtaskSelected": false,
+        "market_amount": 506
+      },
+      {
+        "id": 21,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.8500542640686,
+        "wtaskCurrent": 15,
+        "wtaskSelected": false
+      },
+      {
+        "id": 22,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "wtaskSelected": false,
+        "market_amount": 175
+      },
+      {
+        "id": 23,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "wtaskSelected": false,
+        "market_amount": 390
+      },
+      {
+        "id": 24,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "wtaskSelected": false,
+        "market_amount": 109
+      },
+      {
+        "id": 25,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.64999294281006,
+        "wtaskCurrent": 8,
+        "wtaskSelected": false
+      },
+      {
+        "id": 26,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": -77,
+        "wtaskCurrent": 125,
+        "wtaskSelected": false
+      },
+      {
+        "id": 27,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0,
+        "wtaskCurrent": 10,
+        "wtaskSelected": false,
+        "market_amount": 171
+      },
+      {
+        "id": 28,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": -77,
+        "wtaskCurrent": 10,
+        "wtaskSelected": false
+      },
+      {
+        "id": 29,
+        "unlocked": true,
+        "wtaskMax": 150,
+        "repair_info": 0.70008420944214,
+        "wtaskCurrent": 50,
+        "wtaskSelected": false
+      },
+      {
+        "id": 30,
+        "unlocked": true,
+        "repair_info": 0.68483734130859,
+        "wtaskCurrent": 35
+      },
+      {
+        "id": 31,
+        "unlocked": true,
+        "repair_info": 0.30013966560364,
+        "wtaskCurrent": 50
+      },
+      {
+        "id": 32,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 641
+      },
+      {
+        "id": 33,
+        "unlocked": true,
+        "repair_info": 1.4002320766449,
+        "wtaskCurrent": 200
+      },
+      {
+        "id": 34,
+        "unlocked": true,
+        "repair_info": 0.29278755187988,
+        "wtaskCurrent": 150
+      },
+      {
+        "id": 35,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 529
+      },
+      {
+        "id": 36,
+        "unlocked": true,
+        "repair_info": -77,
+        "wtaskCurrent": 35,
+        "isSocial": true
+      },
+      {
+        "id": 37,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 40,
+        "market_amount": 108
+      },
+      {
+        "id": 38,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 668
+      },
+      {
+        "id": 39,
+        "unlocked": true,
+        "repair_info": 0.59846782684326,
+        "wtaskCurrent": 150
+      },
+      {
+        "id": 40,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 500
+      },
+      {
+        "id": 41,
+        "unlocked": true,
+        "repair_info": 0.94972461462021,
+        "wtaskCurrent": 130
+      },
+      {
+        "id": 42,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 279
+      },
+      {
+        "id": 43,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 308
+      },
+      {
+        "id": 44,
+        "unlocked": true,
+        "repair_info": 5.0994305610657,
+        "wtaskCurrent": 18
+      },
+      {
+        "id": 45,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 10,
+        "market_amount": 379
+      },
+      {
+        "id": 46,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 408
+      },
+      {
+        "id": 47,
+        "unlocked": true,
+        "repair_info": 0.1499959230423,
+        "wtaskCurrent": 20
+      },
+      {
+        "id": 48,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 15,
+        "market_amount": 9980
+      },
+      {
+        "id": 49,
+        "unlocked": true,
+        "repair_info": -77,
+        "wtaskCurrent": 10
+      },
+      {
+        "id": 50,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 15,
+        "market_amount": 565
+      },
+      {
+        "id": 51,
+        "unlocked": true,
+        "repair_info": 0.7500422000885,
+        "wtaskCurrent": 30
+      },
+      {
+        "id": 52,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 297
+      },
+      {
+        "id": 53,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 100,
+        "market_amount": 542
+      },
+      {
+        "id": 54,
+        "unlocked": true,
+        "repair_info": 0.54854202270508,
+        "wtaskCurrent": 50
+      },
+      {
+        "id": 55,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 1000,
+        "market_amount": 375
+      },
+      {
+        "id": 56,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 100,
+        "market_amount": 274
+      },
+      {
+        "id": 57,
+        "unlocked": true,
+        "repair_info": 0.19986438751221,
+        "wtaskCurrent": 30
+      },
+      {
+        "id": 58,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 300,
+        "market_amount": 211
+      },
+      {
+        "id": 59,
+        "unlocked": true,
+        "repair_info": -77,
+        "wtaskCurrent": 1,
+        "isSocial": true
+      },
+      {
+        "id": 60,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 325
+      },
+      {
+        "id": 61,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 315
+      },
+      {
+        "id": 62,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 164,
+        "market_amount": 9990
+      },
+      {
+        "id": 63,
+        "unlocked": true,
+        "repair_info": 0.85072755813599,
+        "wtaskCurrent": 400
+      },
+      {
+        "id": 64,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 627
+      },
+      {
+        "id": 65,
+        "unlocked": true,
+        "repair_info": 0.25032043457031,
+        "wtaskCurrent": 25
+      },
+      {
+        "id": 66,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 15,
+        "market_amount": 439
+      },
+      {
+        "id": 67,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0
+      },
+      {
+        "id": 68,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 9999
+      },
+      {
+        "id": 69,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 8,
+        "market_amount": 618
+      },
+      {
+        "id": 70,
+        "unlocked": true,
+        "repair_info": 1.4992161989212,
+        "wtaskCurrent": 500
+      },
+      {
+        "id": 71,
+        "unlocked": true,
+        "repair_info": 0.99534797668457,
+        "wtaskCurrent": 250
+      },
+      {
+        "id": 72,
+        "unlocked": true,
+        "repair_info": 25.590536117554,
+        "wtaskCurrent": 10
+      },
+      {
+        "id": 73,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 9999
+      },
+      {
+        "id": 74,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 9999
+      },
+      {
+        "id": 75,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 175,
+        "market_amount": 440
+      },
+      {
+        "id": 76,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 150,
+        "market_amount": 604
+      },
+      {
+        "id": 77,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 250,
+        "market_amount": 335
+      },
+      {
+        "id": 78,
+        "unlocked": true,
+        "repair_info": 0.19999861717224,
+        "wtaskCurrent": 45
+      },
+      {
+        "id": 79,
+        "unlocked": true,
+        "repair_info": 0.088644027709961,
+        "wtaskCurrent": 30
+      },
+      {
+        "id": 80,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 15,
+        "market_amount": 9999
+      },
+      {
+        "id": 81,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 9999
+      },
+      {
+        "id": 82,
+        "unlocked": true,
+        "repair_info": 0.1999989002943,
+        "wtaskCurrent": 10
+      },
+      {
+        "id": 83,
+        "unlocked": true,
+        "repair_info": 0.30137062072754,
+        "wtaskCurrent": 100
+      },
+      {
+        "id": 84,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 10,
+        "market_amount": 613
+      },
+      {
+        "id": 85,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 40,
+        "market_amount": 521
+      },
+      {
+        "id": 86,
+        "unlocked": true,
+        "repair_info": -77,
+        "wtaskCurrent": 100
+      },
+      {
+        "id": 87,
+        "unlocked": true,
+        "repair_info": 0.19999504089355,
+        "wtaskCurrent": 500
+      },
+      {
+        "id": 88,
+        "unlocked": true,
+        "repair_info": -77,
+        "wtaskCurrent": 2,
+        "isSocial": true
+      },
+      {
+        "id": 89,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 2,
+        "market_amount": 9976
+      },
+      {
+        "id": 90,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 60,
+        "market_amount": 591
+      },
+      {
+        "id": 91,
+        "unlocked": true,
+        "repair_info": 0.99999916553497,
+        "wtaskCurrent": 1
+      },
+      {
+        "id": 92,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 250,
+        "market_amount": 390
+      },
+      {
+        "id": 93,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 20,
+        "market_amount": 539
+      },
+      {
+        "id": 94,
+        "unlocked": true,
+        "repair_info": 0.45025229454041,
+        "wtaskCurrent": 35
+      },
+      {
+        "id": 95,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 80,
+        "market_amount": 450
+      },
+      {
+        "id": 96,
+        "unlocked": true,
+        "repair_info": 0.75100696086884,
+        "wtaskCurrent": 150
+      },
+      {
+        "id": 97,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 40,
+        "market_amount": 437
+      },
+      {
+        "id": 98,
+        "unlocked": true,
+        "repair_info": 0.94534492492676,
+        "wtaskCurrent": 75
+      },
+      {
+        "id": 99,
+        "unlocked": true,
+        "repair_info": 0,
+        "wtaskCurrent": 0
+      },
+      {
+        "id": 100,
+        "unlocked": false,
+        "repair_info": 0,
+        "wtaskCurrent": 0,
+        "market_amount": 320
+      }
+    ],
+    "skills": [
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": true
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      },
+      {
+        "unlocked": false
+      }
+    ],
+    "achievements": [
+      600,
+      900,
+      600,
+      50,
+      700,
+      300,
+      150,
+      75,
+      200,
+      100,
+      100,
+      20,
+      10,
+      3,
+      50,
+      100,
+      75,
+      100,
+      1000,
+      450,
+      30,
+      1,
+      50,
+      150,
+      200,
+      86400,
+      360000,
+      1080000,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      365,
+      200,
+      400,
+      114,
+      400,
+      400,
+      400,
+      200,
+      300,
+      500,
+      2000,
+      500,
+      150,
+      750,
+      75,
+      400,
+      400,
+      3500,
+      40,
+      3600000,
+      700,
+      390,
+      390,
+      300,
+      30
+    ],
+    "platform": "3",
+    "is_imported": true,
+    "hcCurrentXP": 68160912,
+    "hcKillCount": 75427,
+    "hcDeathCount": 117115,
+    "hcWinCount": 3738,
+    "hcLossCount": 8478,
+    "playerClass": 0,
+    "isClanLeader": true,
+    "clanTag": "[#ff35f9]CAZZO",
+    "clan_role": 8,
+    "clan_message": "Ставь 30-75% вклад или уходи из клана",
+    "clan_name": "CAZZO",
+    "clan_earn": "110466000",
+    "clan_earn_proc": "0.1",
+    "clan_place": "2",
+    "wl_perm": false,
+    "wl_list": [
+      4805365
+    ],
+    "voteInfo": [],
+    "contracts": {
+      "user_id": "106030",
+      "easy_counter": 0,
+      "normal_counter": 0,
+      "hard_counter": 0,
+      "current_easy": 80,
+      "current_normal": 78,
+      "current_hard": 75,
+      "timer_end": "1672711199"
+    },
+    "is_suspect": false
+  },
+  "stats": {
+    "timeOnline": 7599862,
+    "timeHardcore": 4444872,
+    "totalDamage": 42154804,
+    "totalAmmo": 5278939,
+    "headShots": 20657,
+    "doubleHeadShots": 2750,
+    "longShots": 30651,
+    "doubleKills": 9541,
+    "tripleKills": 1789,
+    "rageKills": 5083,
+    "stormKills": 786,
+    "proKills": 155,
+    "assists": 65469,
+    "creditsSpent": 95222716,
+    "armstreaksEarned": 13087,
+    "armstreaksUsed": 10084,
+    "knifeKills": 1800,
+    "grenadeKills": 6388,
+    "teamKills": 0,
+    "suicides": 676,
+    "bearKills": 76054,
+    "usecKills": 78095,
+    "favGun": 86,
+    "favPerk": -1,
+    "totalHits": 1129273,
+    "weaponKills": [
+      1009,
+      208,
+      6290,
+      718,
+      309,
+      1025,
+      210,
+      189,
+      252,
+      2521,
+      1301,
+      1272,
+      2010,
+      876,
+      408,
+      2003,
+      180,
+      1621,
+      673,
+      570,
+      183,
+      437,
+      264,
+      2697,
+      1370,
+      78,
+      959,
+      3501,
+      623,
+      174,
+      1635,
+      1041,
+      728,
+      1678,
+      1347,
+      1,
+      1089,
+      3262,
+      59,
+      360,
+      379,
+      908,
+      363,
+      215,
+      495,
+      2048,
+      362,
+      146,
+      559,
+      11964,
+      277,
+      35,
+      915,
+      1021,
+      1621,
+      3251,
+      5821,
+      111,
+      717,
+      538,
+      0,
+      53,
+      256,
+      2025,
+      9,
+      805,
+      5025,
+      101,
+      14052,
+      353,
+      3666,
+      860,
+      1762,
+      0,
+      120,
+      422,
+      917,
+      4998,
+      92,
+      893,
+      795,
+      0,
+      27,
+      1661,
+      989,
+      4047,
+      60345,
+      515,
+      26,
+      309,
+      2766,
+      7,
+      331,
+      285,
+      110,
+      1234,
+      1586,
+      1002,
+      718,
+      0,
+      1
+    ],
+    "matches_started": 21742,
+    "matches_ended": 12946
+  },
+  "social": {
+    "first_name": "",
+    "last_name": "",
+    "photo": "https://www.contractwarsgame.com/uploads/avatars/110409_b6b280d87db3a2fd3beb51a595e65bba.png",
+    "photo_medium": "https://www.contractwarsgame.com/uploads/avatars/110409_b6b280d87db3a2fd3beb51a595e65bba.png",
+    "photo_big": "https://www.contractwarsgame.com/uploads/avatars/110409_b6b280d87db3a2fd3beb51a595e65bba.png",
+    "link": ""
+  },
+  "result": 0,
+  "hops_secret_key": "c66ed0e2c53cadd36619a2e04dc1b7d0"
+}

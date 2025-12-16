@@ -1,0 +1,6 @@
+{
+  "result": 1,
+  "error_code": 101,
+  "error_msg": "Request limit hit!",
+  "request_count": 1
+}
