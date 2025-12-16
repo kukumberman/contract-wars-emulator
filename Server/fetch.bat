@@ -1,3 +1,4 @@
+curl -o "getVersion.json" "https://gw-01.contractwarsgame.com/adm.php?q=setting/getVersion"
 curl -o "getGlobals.json" "https://gw-01.contractwarsgame.com/adm.php?q=setting/getGlobals&platform=standalone"
 curl -o "getMaps.json" "https://gw-01.contractwarsgame.com/adm.php?q=setting/getMaps&platform=standalone"
 curl -o "getRoulette.json" "https://gw-01.contractwarsgame.com/adm.php?q=setting/getRoulette&platform=standalone"

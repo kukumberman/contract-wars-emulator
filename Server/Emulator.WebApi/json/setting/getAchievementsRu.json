@@ -1,0 +1,679 @@
+{
+  "achievements": [
+    {
+      "name": "СТАРАЯ ШКОЛА",
+      "description": "Сделать 600 убийств пистолетами",
+      "type": "kill",
+      "count": 600,
+      "prize": 5500,
+      "target": "any",
+      "killType": "kill",
+      "weaponNature": "pistol"
+    },
+    {
+      "name": "СТРЕЛОК",
+      "description": "Сделать 900 убийств из штурмовых винтовок",
+      "type": "kill",
+      "count": 900,
+      "prize": 6000,
+      "target": "any",
+      "killType": "kill",
+      "weaponNature": "assault_rifle"
+    },
+    {
+      "name": "ОХОТНИК",
+      "description": "Сделать 600 убийств из дробовиков",
+      "type": "kill",
+      "count": 600,
+      "prize": 7000,
+      "target": "any",
+      "killType": "kill",
+      "weaponNature": "shotgun"
+    },
+    {
+      "name": "ЕГЕРЬ",
+      "description": "Сделать 50 двойных убийств из ИЖ-43",
+      "type": "kill",
+      "count": 50,
+      "prize": 10000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "doubleKill",
+      "weaponNature": "shotgun",
+      "weaponsId": [
+        6
+      ]
+    },
+    {
+      "name": "АНГЕЛ СМЕРТИ",
+      "description": "Сделать 700 long-shotов из снайперок",
+      "type": "kill",
+      "count": 700,
+      "prize": 8000,
+      "target": "any",
+      "killType": "longshot",
+      "weaponNature": "sniper_rifle"
+    },
+    {
+      "name": "SHARP END",
+      "description": "Сделать 300 убийств ножом",
+      "type": "kill",
+      "count": 300,
+      "prize": 5500,
+      "target": "any",
+      "killType": "kill",
+      "weaponNature": "knife"
+    },
+    {
+      "name": "РАЗРУШИТЕЛЬ",
+      "description": "Сделать 150 убийств гранатами",
+      "type": "kill",
+      "count": 150,
+      "prize": 3500,
+      "target": "any",
+      "killType": "kill",
+      "weaponNature": "grenade"
+    },
+    {
+      "name": "OPERATOR",
+      "description": "Стать по результату матча TargDes первым 75 раз",
+      "type": "matchResult",
+      "count": 75,
+      "prize": 7000,
+      "GameMode": "TargetDesignation",
+      "MatchResultInfo": "FirstPlace"
+    },
+    {
+      "name": "SHADOWRUNNER",
+      "description": "Сделать 200 хедшотов из бесшумного оружия",
+      "type": "kill",
+      "count": 200,
+      "prize": 3000,
+      "target": "any",
+      "killType": "headshot",
+      "hasSS": true,
+      "modHasSS": true
+    },
+    {
+      "name": "КОНТРАКТОР",
+      "description": "Достигнуть 100 командных побед",
+      "type": "matchResult",
+      "count": 100,
+      "prize": 4000,
+      "MatchResultInfo": "TeamWin"
+    },
+    {
+      "name": "СПЕЦНАЗ",
+      "description": "Сделать 100 двойных убийств находясь при смерти",
+      "type": "kill",
+      "count": 100,
+      "prize": 10000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "doubleKill",
+      "atDeath": true
+    },
+    {
+      "name": "ОРУЖЕЙНИК 1-ОЙ СТЕПЕНИ",
+      "description": "Выполнить 20 w-taskов",
+      "type": "wtaskComplete",
+      "count": 20,
+      "prize": 15000
+    },
+    {
+      "name": "ОРУЖЕЙНИК 2-ОЙ СТЕПЕНИ",
+      "description": "Выполнить 10 w-taskов",
+      "type": "wtaskComplete",
+      "count": 10,
+      "prize": 5000
+    },
+    {
+      "name": "ОРУЖЕЙНИК 3-ЕЙ СТЕПЕНИ",
+      "description": "Выполнить 3 w-taskа",
+      "type": "wtaskComplete",
+      "count": 3,
+      "prize": 1000
+    },
+    {
+      "name": "TRIPLE KILLER",
+      "description": "Сделать 50 тройных убийств",
+      "type": "kill",
+      "count": 50,
+      "prize": 15000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "trippleKill"
+    },
+    {
+      "name": "СНАЙПЕР",
+      "description": "Сделать 100 double-killов из снайперок",
+      "type": "kill",
+      "count": 100,
+      "prize": 25000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "doubleKill",
+      "weaponNature": "sniper_rifle"
+    },
+    {
+      "name": "NEMESIS",
+      "description": "Сделать 75 двойных хедшотов",
+      "type": "kill",
+      "count": 75,
+      "prize": 23000,
+      "target": "any",
+      "killType": "headshot",
+      "difficult": "doubleHeadshot"
+    },
+    {
+      "name": "ВЕТЕРАН",
+      "description": "Сделать 100 prokillов",
+      "type": "kill",
+      "count": 100,
+      "prize": 30000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "prokill"
+    },
+    {
+      "name": "ПОДАВИТЕЛЬ",
+      "description": "Сделать 1000 убийств из пулеметов",
+      "type": "kill",
+      "count": 1000,
+      "prize": 7000,
+      "target": "any",
+      "killType": "kill",
+      "weaponNature": "machinegun"
+    },
+    {
+      "name": "РАЗВЕДЧИК",
+      "description": "Сделать 450 убийств из ПП",
+      "type": "kill",
+      "count": 450,
+      "prize": 4000,
+      "target": "any",
+      "killType": "kill",
+      "weaponNature": "automatic_pistol"
+    },
+    {
+      "name": "THE KING",
+      "description": "Неизвестно",
+      "type": "kill",
+      "count": 30,
+      "prize": 37000,
+      "target": "any",
+      "killType": "headshot",
+      "difficult": "storm",
+      "lastClip": true
+    },
+    {
+      "name": "ИГРОК",
+      "description": "Стать по результату матча первым",
+      "type": "matchResult",
+      "count": 1,
+      "prize": 300,
+      "MatchResultInfo": "FirstPlace"
+    },
+    {
+      "name": "НАЕМНИК",
+      "description": "Уничтожить 50 противников",
+      "type": "kill",
+      "count": 50,
+      "prize": 500,
+      "target": "any",
+      "killType": "kill"
+    },
+    {
+      "name": "DARK STAR",
+      "description": "Неизвестно",
+      "type": "kill",
+      "count": 150,
+      "prize": 7500,
+      "target": "any",
+      "killType": "longshot",
+      "weaponNature": "pistol"
+    },
+    {
+      "name": "SPADES CROSS",
+      "description": "Неизвестно",
+      "type": "kill",
+      "count": 200,
+      "prize": 10000,
+      "target": "any",
+      "killType": "kill",
+      "lastClip": true
+    },
+    {
+      "name": "ЭКСПЕРТ 3-ГО КЛАССА",
+      "description": "Отвоевать 24 часа игрового времени",
+      "type": "onlineTime",
+      "timeNeeded_Seconds": 86400,
+      "prize": 5000
+    },
+    {
+      "name": "ЭКСПЕРТ 2-ГО КЛАССА",
+      "description": "Отвоевать 100 часов игрового времени",
+      "type": "onlineTime",
+      "timeNeeded_Seconds": 360000,
+      "prize": 10000
+    },
+    {
+      "name": "ЭКСПЕРТ 1-ГО КЛАССА",
+      "description": "Отвоевать 300 часов игрового времени",
+      "type": "onlineTime",
+      "timeNeeded_Seconds": 1080000,
+      "prize": 40000
+    },
+    {
+      "name": "ЭКСПЕРТ GLOCK",
+      "description": "Сделать 200 хедшотов из Глока",
+      "type": "kill",
+      "count": 200,
+      "prize": 7000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        2
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ RAGING JUDGE",
+      "description": "Сделать 200 хедшотов из RJ",
+      "type": "kill",
+      "count": 200,
+      "prize": 7000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        14
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ MP5SD6",
+      "description": "Сделать 200 хедшотов из MP5SD6",
+      "type": "kill",
+      "count": 200,
+      "prize": 8000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        15
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ АКМС",
+      "description": "Сделать 200 хедшотов из АКМС",
+      "type": "kill",
+      "count": 200,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        27
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ ТКПД",
+      "description": "Сделать 200 хедшотов из ТКПД",
+      "type": "kill",
+      "count": 200,
+      "prize": 13000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        13
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ СР3М ВИХРЬ",
+      "description": "Сделать 200 хедшотов из СР3М",
+      "type": "kill",
+      "count": 200,
+      "prize": 15000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        9
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ ТКПД-С",
+      "description": "Сделать 200 лонгшотов из ТКПД-С",
+      "type": "kill",
+      "count": 200,
+      "prize": 19000,
+      "target": "any",
+      "killType": "longshot",
+      "weaponsId": [
+        20
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ MK14 EBR",
+      "description": "Сделать 200 хедшотов из MK14 EBR",
+      "type": "kill",
+      "count": 200,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        22
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ ПЕРНАЧ",
+      "description": "Сделать 200 хедшотов из Пернача",
+      "type": "kill",
+      "count": 200,
+      "prize": 9000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        17
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ EBR SNIPER",
+      "description": "Сделать 200 хедшотов из EBR SNIPER",
+      "type": "kill",
+      "count": 200,
+      "prize": 12500,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        23
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ АС ВАЛ",
+      "description": "Сделать 200 хедшотов из АС ВАЛ КОБРА",
+      "type": "kill",
+      "count": 200,
+      "prize": 18000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        24
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ ГШ-18",
+      "description": "Сделать 200 хедшотов из ГШ-18",
+      "type": "kill",
+      "count": 200,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        32
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ AEK",
+      "description": "Сделать 400 хедшотов",
+      "type": "kill",
+      "count": 400,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        45
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ Desert Eagle",
+      "description": "Сделать 200 хедшотов",
+      "type": "kill",
+      "count": 200,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        50
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ DT SRS",
+      "description": "Сделать 400 лонгшотов",
+      "type": "kill",
+      "count": 400,
+      "prize": 10000,
+      "target": "any",
+      "killType": "longshot",
+      "weaponsId": [
+        37
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ DT SRS mk.2",
+      "description": "Сделать 400 хедшотов",
+      "type": "kill",
+      "count": 400,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        40
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ Enforcer",
+      "description": "Сделать 400 хедшотов",
+      "type": "kill",
+      "count": 400,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        46
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ G36C",
+      "description": "Сделать 400 хедшотов",
+      "type": "kill",
+      "count": 400,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        53
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ P90 DEVGRU",
+      "description": "Сделать 400 хедшотов",
+      "type": "kill",
+      "count": 400,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        52
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ ПММ-12",
+      "description": "Сделать 200 хедшотов",
+      "type": "kill",
+      "count": 200,
+      "prize": 10000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        43
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ USP Match",
+      "description": "Сделать 300 лонгшотов",
+      "type": "kill",
+      "count": 300,
+      "prize": 10000,
+      "target": "any",
+      "killType": "longshot",
+      "weaponsId": [
+        42
+      ]
+    },
+    {
+      "name": "ЭКСПЕРТ MP5SD SPEC",
+      "description": "Сделать 500 хедшотов",
+      "type": "kill",
+      "count": 500,
+      "prize": 50000,
+      "target": "any",
+      "killType": "headshot",
+      "weaponsId": [
+        48
+      ]
+    },
+    {
+      "name": "ОБНАРУЖИТЕЛЬ",
+      "description": "Обнаружить сонаром 2000 врагов",
+      "type": "sonarDetection",
+      "count": 2000,
+      "prize": 15000
+    },
+    {
+      "name": "МИНОМЕТЧИК",
+      "description": "Убить минометным ударом 500 врагов",
+      "type": "kill",
+      "count": 500,
+      "prize": 10000,
+      "killType": "kill",
+      "weaponNature": "mortar"
+    },
+    {
+      "name": "КВАДКИЛЛЕР Iст.",
+      "description": "Сделать 150 квадкиллов",
+      "type": "kill",
+      "count": 150,
+      "prize": 20000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "quadkill"
+    },
+    {
+      "name": "КВАДКИЛЛЕР IIст.",
+      "description": "Сделать 750 квадкиллов",
+      "type": "kill",
+      "count": 750,
+      "prize": 75000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "quadkill"
+    },
+    {
+      "name": "МАСТЕР НОЖЕВОГО БОЯ",
+      "description": "Сделать 75 двойных убийств ножом",
+      "type": "kill",
+      "count": 75,
+      "prize": 70000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "doubleKill",
+      "weaponNature": "knife"
+    },
+    {
+      "name": "VIP KLLR",
+      "description": "Сделать 400 VIP убийств",
+      "type": "kill",
+      "count": 400,
+      "prize": 20000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "vipkill"
+    },
+    {
+      "name": "NEMESIS II",
+      "description": "Сделать 400 двойных хедшотов",
+      "type": "kill",
+      "count": 400,
+      "prize": 35000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "doubleHeadshot"
+    },
+    {
+      "name": "АНГЕЛ СМЕРТИ II",
+      "description": "Сделать 3500 лонгшотов из снайперок",
+      "type": "kill",
+      "count": 3500,
+      "prize": 35000,
+      "target": "any",
+      "killType": "longshot",
+      "weaponNature": "sniper_rifle"
+    },
+    {
+      "name": "SILVER SNAKE",
+      "description": "Неизвестно",
+      "type": "kill",
+      "count": 40,
+      "prize": 35000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "trippleKill",
+      "atDeath": true
+    },
+    {
+      "name": "ТРУ-ЭКСПЕРТ",
+      "description": "Отыграть онлайн 1000 часов",
+      "type": "onlineTime",
+      "timeNeeded_Seconds": 3600000,
+      "prize": 40000
+    },
+    {
+      "name": "NEMESIS III",
+      "description": "Сделать 700 двойных хедшотов",
+      "type": "kill",
+      "count": 700,
+      "prize": 95000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "doubleHeadshot"
+    },
+    {
+      "name": "ПРОКИЛЛЕР Iст.",
+      "description": "Сделать 2000 PROKillов",
+      "type": "kill",
+      "count": 2000,
+      "prize": 150000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "prokill"
+    },
+    {
+      "name": "ПРОКИЛЛЕР IIст.",
+      "description": "Сделать 1000 PROKillов",
+      "type": "kill",
+      "count": 1000,
+      "prize": 75000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "prokill"
+    },
+    {
+      "name": "ПРОКИЛЛЕР IIIст.",
+      "description": "Сделать 300 PROKillов",
+      "type": "kill",
+      "count": 300,
+      "prize": 40000,
+      "target": "any",
+      "killType": "kill",
+      "difficult": "prokill"
+    },
+    {
+      "name": "DRAGONSTAR",
+      "description": "Неизвестно",
+      "type": "kill",
+      "count": 30,
+      "prize": 100000,
+      "target": "any",
+      "killType": "headshot",
+      "difficult": "storm",
+      "atDeath": true,
+      "lastClip": true
+    }
+  ]
+}

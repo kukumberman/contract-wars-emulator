@@ -1,0 +1,2806 @@
+{
+  "skills": [
+    {
+      "type": "analyze1",
+      "name": "Аналитик I",
+      "function": "Умение позволяет визуально оценивать состояние здоровья бойцов в команде",
+      "bonus": "Отображение здоровья дружественных бойцов",
+      "CR": 15000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "scan"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "analyze2",
+      "name": "Аналитик II",
+      "function": "Дальнейшее развитие аналитических навыков позволяет оценивать состояния здоровья вражеских бойцов",
+      "bonus": "Отображение здоровья вражеских бойцов",
+      "CR": 30000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "analyze1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "scan",
+      "name": "Сканер",
+      "function": "Подключение к вражескому ретранслятору позволяет засекать использование поддержки вражескими бойцами",
+      "bonus": "Отображение на радаре иконок вражеской поддержки",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "operator_pp"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "analyze3",
+      "name": "Аналитик III",
+      "function": "Навык обнаружения вражеских классов",
+      "bonus": "Отбражение вражеских классов бойцов на тактической карте",
+      "CR": 50000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "analyze2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "accr_p",
+      "name": "Базовый курс IPSC для пистолетов",
+      "function": "Тренировка меткости стрельбы из пистолетов международного класса IPSC",
+      "bonus": "Точность пистолетов +5 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 1,
+      "BG": 0,
+      "class": 4,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mob1",
+      "name": "Базовое облегчение конструкции",
+      "function": "Оптимизация веса деталей оружия за счет сверления отверстий и выемок",
+      "bonus": "Мобильность основного оружия +3",
+      "CR": 0,
+      "GP": 0,
+      "SP": 1,
+      "BG": 0,
+      "class": 4,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "sitspeed",
+      "name": "Передвижение в присяде",
+      "function": "Отработка передвижения в присяде",
+      "bonus": "Скорость передвижения в присяде +25%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "accr_p",
+        "mob1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rec_p",
+      "name": "Курс Magpul для пистолетов",
+      "function": "Базовый тактический курс фирмы Magpul для стрельбы из пистолетов ",
+      "bonus": "Уменьшение отдачи пистолетов на 10 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "accr_p"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rel1",
+      "name": "Базовый курс быстрой перезарядки",
+      "function": "Навык ускоренной перезарядки основного оружия",
+      "bonus": "Ускорение перезарядки на 5 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "mob1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "operator_pp",
+      "name": "Оператор-скаут",
+      "function": "Многочасовая отработка приемов тактической работы с оружием",
+      "bonus": "Скорость смены оружия на 40% быстрее",
+      "CR": 0,
+      "GP": 20,
+      "SP": 3,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "sitspeed"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "rel_p",
+      "name": "Продвинутый курс IPSC для пистолетов",
+      "function": "Навык ускоренной перезарядки пистолетов",
+      "bonus": "Ускорение перезарядки пистолетов на 10 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "rec_p"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mob2",
+      "name": "Легкие сплавы в конструкции",
+      "function": "Облегчение узлов и деталей оружия за счет применения легких сплавов",
+      "bonus": "Мобильность основного оружия +6",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "rel1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "ammo_p",
+      "name": "Доп. пистолетные магазины",
+      "function": "Комплектация бойца дополнительными магазинами к пистолету. Арендуемый навык",
+      "bonus": "+2 магазина к пистолету",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 4,
+      "requirements": [],
+      "rentPrice": [
+        30,
+        80,
+        250
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "ammo_pp",
+      "name": "Дополнительные магазины к ПП",
+      "function": "Комплектация бойца дополнительными магазинами к ПП",
+      "bonus": "+2 магазина к ПП",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 4,
+      "requirements": [],
+      "rentPrice": [
+        15,
+        20,
+        25
+      ],
+      "rentTime": [
+        1,
+        2,
+        3
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "dam_p",
+      "name": "Спецпатроны для пистолета",
+      "function": "Патроны с разделяющейся пулей, наносящие дополнительный урон",
+      "bonus": "Убойность пистолетов +10 единиц",
+      "CR": 55000,
+      "GP": 60,
+      "SP": 2,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "rec2_p"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "knife",
+      "name": "Ножевая подготовка",
+      "function": "Тренировка работы с холодным оружием от профессиональных бойцов спецназа",
+      "bonus": "Скорость удара ножом выше в 1.5 раза",
+      "CR": 15000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "longb1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mob3",
+      "name": "Облегчение затворной группы",
+      "function": "Трудоемкая модификация оружия, направленная на облегчение деталей затвора и УСМ",
+      "bonus": "Мобильность основного оружия +8",
+      "CR": 45000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "firerate"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rec2_p",
+      "name": "Эксперт курс Magpul",
+      "function": "Персональная тренировка стрельбы из пистолета от лучших специалистов Magpul",
+      "bonus": "Уменьшение отдачи пистолетов на 15 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "rel_p"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "longb1",
+      "name": "Удлиненный ствол I",
+      "function": "Базовая модификация направленная на увеличение длины ствола",
+      "bonus": "Дальность стрельбы +10 основного оружия",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "mob2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mast_p",
+      "name": "Мастер пистолетов",
+      "function": "Мастерские навыки обращения с пистолетами",
+      "bonus": "Увеличенный опыт за убийство из пистолета x2.0",
+      "CR": 45000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "dam_p"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "firerate",
+      "name": "Увеличения темпа стрельбы",
+      "function": "Сокращение длины газоотвода, увеличение жесткости возвратной пружины",
+      "bonus": "Скорострельность основного оружия +5",
+      "CR": 20000,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "longb1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mast_scout",
+      "name": "Мастер-скаут",
+      "function": "Мастерские навыки работы разведчиком-скаутом ",
+      "bonus": "Опыт за убийство ножом x3",
+      "CR": 90000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "knife"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "uniq_p",
+      "name": "Уникальный пистолет",
+      "function": "Подтверждение профессиональных навыков в виде уникального пистолета",
+      "bonus": "",
+      "CR": 45000,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "mast_p"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "silwalk",
+      "name": "Теневая подготовка ",
+      "function": "Навык бесшумного передвижения за счет использования специальной обуви и тренировок",
+      "bonus": "Бесшумное передвижение",
+      "CR": 100000,
+      "GP": 0,
+      "SP": 8,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "analyze3"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "uniq_pp",
+      "name": "Уникальный ПП",
+      "function": "Подтверждение профессиональных навыков в виде уникального ПП",
+      "bonus": "Витязь-СН",
+      "CR": 200000,
+      "GP": 455,
+      "SP": 1,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "mast_scout"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "hp5_scout",
+      "name": "Выносливость разведчика",
+      "function": "Курс общей физической подготовки разведчика-скаута",
+      "bonus": "+10 единиц к общему здоровью",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "dam_p"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "arm_limbs",
+      "name": "Бронещитки",
+      "function": "Легкие кевларовые бронещитки для защиты рук и ног",
+      "bonus": "Уменьшение повреждения рукам и ногам на 20 процентов",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "hp5_scout"
+      ],
+      "rentPrice": [
+        20,
+        60,
+        200
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "fall",
+      "name": "Физподготовка",
+      "function": "Комплекс физических упражнений и тренировок для бойцов спецназа ВВ РФ",
+      "bonus": "Уменьшение повреждений при падении в два раза",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "hp5_assault"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "regen1",
+      "name": "Биоподготовка",
+      "function": "Комплекс медицинских процедур и препаратов ускоряющих заживление ран",
+      "bonus": "Регенерация здоровья при пониженных значениях (< 40)",
+      "CR": 35000,
+      "GP": 0,
+      "SP": 7,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "operator_storm"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "regen2",
+      "name": "Усиленная биоподготовка",
+      "function": "Расширение диапазона регенерационных свойств медицинских препаратов",
+      "bonus": "Регенерация здоровья при пониженных значениях (< 60)",
+      "CR": 35000,
+      "GP": 60,
+      "SP": 8,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "regen1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "arm1",
+      "name": "SVS Soft Armor Cover",
+      "function": "Легкий кевларовый бронежилет. Обладает слабой защитой. ",
+      "bonus": "Броня 20 единиц",
+      "CR": 15000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "operator_storm"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "arm2",
+      "name": "LBT 6094",
+      "function": "Легкий удобный бронежилет. Плита 4 класса защиты. Хорошо зарекомендовал себя в USNAVY Seals",
+      "bonus": "Броня 40 единиц",
+      "CR": 25000,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "arm1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "arm3",
+      "name": "Дефендер-2",
+      "function": "Модификация бронежилета ФОРТ Дефендер. Облегченная конструкция оснащена бронепластинами 3-го класса",
+      "bonus": "Броня 60 единиц",
+      "CR": 35000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "arm2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "arm4",
+      "name": "ФОРТ Редут Т5",
+      "function": "Усиленный вариант бронежилетов серии «Редут» 5-го класса защиты",
+      "bonus": "Броня 80 единиц",
+      "CR": 45000,
+      "GP": 80,
+      "SP": 7,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "arm3"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "arm5",
+      "name": "ФОРТ Росич + шлем",
+      "function": "Металло-керамический бронежилет 6-го класса защиты + усиленный шлем.",
+      "bonus": "Броня 130 единиц + защита головы от пули уроном <60",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "arm4"
+      ],
+      "rentPrice": [
+        90,
+        350,
+        1000
+      ],
+      "rentTime": [
+        1,
+        5,
+        15
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "rel2",
+      "name": "Тактический курс Альфа",
+      "function": "Специализированный курс обращения с основным оружием от группы А",
+      "bonus": "Ускорение перезарядки на 5 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 1,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "longb2",
+      "name": "Удлиненный ствол II",
+      "function": "Базовая модификация направленная на увеличение длины ствола",
+      "bonus": "Дальность стрельбы +15 основного оружия",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "rel2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rec1",
+      "name": "Демпферный приклад",
+      "function": "Приклад, оснащенный пружинным демпфером, гасящим отдачу",
+      "bonus": "Уменьшение отдачи основного оружия на 3 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "rel2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "hp5_assault",
+      "name": "Выносливость штурмовика",
+      "function": "Курс общей физической подготовки штурмовика",
+      "bonus": "+5 единиц к общему здоровью",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "rel2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "ammo_shot",
+      "name": "Увеличенный боезапас дробовиков",
+      "function": "Снабжение бойца дополнительными патронами для дробовика. Арендуемый навык",
+      "bonus": "+20 патронов к дробовику",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 1,
+      "requirements": [],
+      "rentPrice": [
+        15,
+        20,
+        25
+      ],
+      "rentTime": [
+        1,
+        2,
+        3
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "ammo_rifle",
+      "name": "Доп. магазины штурмвинтовки",
+      "function": "Комплектация дополнительными магазинами для штурмовой винтовки. Арендуемый навык",
+      "bonus": "+2 магазина к штурмвинтовке",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 1,
+      "requirements": [],
+      "rentPrice": [
+        20,
+        25,
+        30
+      ],
+      "rentTime": [
+        1,
+        2,
+        3
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "penetr",
+      "name": "Специальная форма пуль",
+      "function": "Небольшие изменения формы пуль для достижения большей пробиваемости",
+      "bonus": "Пробиваемость основного оружия +8, пистолетов +5",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "longb2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rel3",
+      "name": "Разгрузка MOLLE",
+      "function": "Использование в экипировки бойца разгрузки системы MOLLE существенно облегчает перезарядку осн. оружия",
+      "bonus": "Ускорение перезарядки основного оружия на 7 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "rec1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "operator_storm",
+      "name": "Оператор-штурмовик",
+      "function": "Многочасовая отработка приемов тактической работы используя штатные прицельные приспособления",
+      "bonus": "Дополнительное увеличение при прицеливании без обвесов",
+      "CR": 25000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "fall",
+        "penetr",
+        "rel3"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "dam1",
+      "name": "FMJ патроны",
+      "function": "Цельнометаллическая оболочка пуль увеличивает урон от попаданий",
+      "bonus": "Урон основного оружия +4",
+      "CR": 20000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "operator_storm"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "dam2",
+      "name": "Soft-point патроны",
+      "function": "Специальные патроны с мягкой свинцовой пулей, деформирующейся при попадании",
+      "bonus": "Урон основного оружия +6",
+      "CR": 100000,
+      "GP": 85,
+      "SP": 5,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "dam1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "mob_shot",
+      "name": "Облегчение дробовиков",
+      "function": "Уменьшение веса дробовика за счет замены материалов на более легкие",
+      "bonus": "Увеличение мобильности дробовиков на 15 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 1,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mob_rifle",
+      "name": "Композитные материалы штурмвинтовок",
+      "function": "Замена материалов накладок цевья, рукоятки штурмовой винтовки на композитные облегченные",
+      "bonus": "Увеличение мобильности дробовиков на 15 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 1,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "stab_rifle",
+      "name": "Стабилизация огня штурмвинтовок",
+      "function": "Техника стрельбы с динамическим гашением отдачи",
+      "bonus": "Уменьшение разброса при продолжительных очередях",
+      "CR": 40000,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "mob_rifle"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mast_storm",
+      "name": "Мастер-штурмовик",
+      "function": "Мастерские навыки работы штурмовиком",
+      "bonus": "Увеличенный опыт за убийство врагов класса штурмовик x1.5",
+      "CR": 80000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "dam2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "uniq_shot",
+      "name": "Уникальный дробовик",
+      "function": "Подтверждение профессиональных навыков в виде уникального дробовика",
+      "bonus": "",
+      "CR": 350000,
+      "GP": 1155,
+      "SP": 4,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "mast_storm"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "uniq_rifle",
+      "name": "Уникальная штурмвинтовка",
+      "function": "Подтверждение профессиональных навыков в виде уникальной штурмовой винтовки",
+      "bonus": "",
+      "CR": 450000,
+      "GP": 975,
+      "SP": 1,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "mast_storm"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "car_hcunlock",
+      "name": "!Ранний HardCore",
+      "function": "Позволяет заходить в HardCore игры с любого уровня.",
+      "bonus": "Ранний доступ в HardCore режим",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        20000,
+        30000,
+        60000
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "rel2_shot",
+      "name": "Тактический патронташ",
+      "function": "Дополнительный патронташ на тактической площадке упрощает процесс заряжания дробовика",
+      "bonus": "Ускорение перезарядки дробовика на 15 единиц",
+      "CR": 35000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 1,
+      "requirements": [
+        "mob_shot"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "att1",
+      "name": "Внимательность I",
+      "function": "Базовый навык повышенного внимания и оценки боевой обстановки позволяет определять откуда прилетело попадание",
+      "bonus": "Отображение сектора откуда пришло попадание",
+      "CR": 15000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "operator_sni"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "att2",
+      "name": "Внимательность II",
+      "function": "Благодаря сопоставлению повреждений от пули, боец способен определить ствол из которого стреляли",
+      "bonus": "Определение оружия, из которого пришло попадание",
+      "CR": 35000,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "att1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "att3",
+      "name": "Внимательность III",
+      "function": "Специальная подготовка, позволяющая определять местонахождение вражеских снайперов",
+      "bonus": "Показ вражеских снайперов бликом оптики, когда они целятся в вас",
+      "CR": 50000,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "att2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "att4",
+      "name": "Оценка бронированности",
+      "function": "Навык повышенного внимания к реакции от попаданий по вражеским бойцам",
+      "bonus": "Индикация бронежилета бойца при попадании в него",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "operator_sni"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "att5",
+      "name": "Гарантированное определение",
+      "function": "Профессиональный навык обнаружения врага и сопровождения контакта",
+      "bonus": "Показ обнаруженных врагов на радаре меткой на экране",
+      "CR": 180000,
+      "GP": 395,
+      "SP": 9,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "att3"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "hear1",
+      "name": "Слух",
+      "function": "Серия специальных тренировок, направленных на улучшение слуха и распознавание выстрелов",
+      "bonus": "Увеличение радиуса слышимости выстрелов врага",
+      "CR": 10000,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "att4"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "hear2",
+      "name": "Слух II",
+      "function": "Дальнейшее улучшение слуховых способностей бойца направленных на контроль поражения целей",
+      "bonus": "Звуковой эффект при попадании во вражеского бойца",
+      "CR": 25000,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "hear1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "hear3",
+      "name": "Сверхслух",
+      "function": "Использование специального электронно-акустического оборудования для максимального улучшения звукового восприятия",
+      "bonus": "Обнаружение выстрелов врагов с ПБС",
+      "CR": 60000,
+      "GP": 125,
+      "SP": 7,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "hear2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "conc",
+      "name": "Прицельная концентрация",
+      "function": "При прицеливании боец вкладывается в оружие, улучшая точность выстрелов основного оружия",
+      "bonus": "При удерживании ПКМ увеличивается точность и зум",
+      "CR": 20000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "accr2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "swalk_sniper",
+      "name": "swalk_sniper",
+      "function": "",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 128,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "accr1",
+      "name": "Курс точной стрельбы Magpul",
+      "function": "Базовая тренировка меткой стрельбы от компании Magpul",
+      "bonus": "Точность основного оружия +3",
+      "CR": 0,
+      "GP": 0,
+      "SP": 1,
+      "BG": 0,
+      "class": 128,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "aim_rec",
+      "name": "Крепкий хват",
+      "function": "Техника прицельной стрельбы с уменьшением отдачи за счет определенного хвата оружия",
+      "bonus": "Отдача в режиме прицеливания ниже на 20% у осн. оружия",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "accr1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "walk_accr",
+      "name": "Стрельба в движении",
+      "function": "Специальная тренировка стрельбы из основного оружия в движении от инструкторов группы А",
+      "bonus": "Точность при передвижении шагом выше в 1.3 раза",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "accr1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rel_sni2",
+      "name": "rel_sni2",
+      "function": "",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 128,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "operator_sni",
+      "name": "Оператор-снайпер",
+      "function": "Теоретические навыки работы с основным оружием, подкрепленные практикой специальных операций",
+      "bonus": "Ускорение прицеливания на 40%",
+      "CR": 20000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "accr2",
+        "marks",
+        "hp5"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "accr2",
+      "name": "Курс точной стрельбы Альфа",
+      "function": "Расширенный курс высокоточной стрельбы из основного оружия от группы А",
+      "bonus": "Точность основного оружия +5",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "walk_accr"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "marks",
+      "name": "Флуоресцентные марки",
+      "function": "Нанесение фосфорных марок, облегчающих прицеливание",
+      "bonus": "Светящиеся марки на прицельных приспособлениях",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "aim_rec"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "accr3",
+      "name": "Курс снайперской подготовки К-43",
+      "function": "Продвинутый курс снайпинга и сверхточной стрельбы от снайперов спецназа",
+      "bonus": "Точность основного оружия +9",
+      "CR": 0,
+      "GP": 100,
+      "SP": 6,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "operator_sni"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "dam3",
+      "name": "!PHP патроны",
+      "function": "Plated Hollow-point экспансивные пули, разделяющиеся при попадании",
+      "bonus": "Урон основного оружия +10",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 1,
+      "requirements": [],
+      "rentPrice": [
+        60,
+        180,
+        400
+      ],
+      "rentTime": [
+        1,
+        5,
+        15
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "longb_sn",
+      "name": "longb_sn",
+      "function": "",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 128,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mast_sni",
+      "name": "Мастер снайпер",
+      "function": "Мастерские навыки снайпера",
+      "bonus": "Двойной опыт за дальние хедшоты (лонгшоты)",
+      "CR": 130000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "pro_sn"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "sit_accr",
+      "name": "Точная стрельба сидя",
+      "function": "Тренировка стрельбы в положении сидя с повышенной точностью из основного оружия",
+      "bonus": "В позиции сидя точность выше в 1.5 раза",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "accr1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "pro_sn",
+      "name": "Профессионал",
+      "function": "Элитный навык сверхточного посыла первого выстрела. Перезарядка сбрасывает этот навык",
+      "bonus": "100% точность первого выстрела в режиме прицеливания",
+      "CR": 50000,
+      "GP": 0,
+      "SP": 7,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "conc"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "uniq_sni",
+      "name": "Уникальная снайперская винтовка",
+      "function": "Подтверждение профессиональных навыков в виде уникальной снайперской винтовки",
+      "bonus": "",
+      "CR": 250000,
+      "GP": 605,
+      "SP": 3,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "mast_sni"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "hp5",
+      "name": "Выносливость снайпера",
+      "function": "Курс общей физической подготовки снайпера",
+      "bonus": "+5 единиц к общему здоровью",
+      "CR": 15000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 128,
+      "requirements": [
+        "sit_accr"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "des1",
+      "name": "Наводчик I",
+      "function": "Теория и практика установки универсального маячкового устройства IRB",
+      "bonus": "Ускорение установкм маяк 1.5x",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 16,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "des2",
+      "name": "Наводчик II",
+      "function": "Комплектация бойца специальным инженерным мультитулом",
+      "bonus": "Ускорение обезвреживания маяка 1.5x",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "des1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "des3",
+      "name": "Наводчик III",
+      "function": "Перехват шифрованного радио сигнала и ИК излучения от установленного маяка",
+      "bonus": "Показ значка установленного маяка на экране",
+      "CR": 15000,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "des2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "sonar1",
+      "name": "Сонар-эксперт I",
+      "function": "Замена акустического модуля сонара на более совершенный",
+      "bonus": "Увеличение радиуса сонара в 2 раза",
+      "CR": 10000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 16,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "sonar2",
+      "name": "Сонар-эксперт II",
+      "function": "Замена аккумуляторов сонара на более энергоемкие",
+      "bonus": "Увеличение времени сонара в 2 раза",
+      "CR": 20000,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "sonar1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "sonar3",
+      "name": "Сонар-эксперт III",
+      "function": "Установка в сонарное устройство дополнительного низкочастотного радиомодуля",
+      "bonus": "Радиус сонара +30 метров",
+      "CR": 30000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "sonar2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mortar1",
+      "name": "Минометчик-эксперт I",
+      "function": "Дополнительное снабжение минометного расчета боеприпасами",
+      "bonus": "8 минометных снарядов в серии",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 16,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mortar2",
+      "name": "Минометчик-эксперт II",
+      "function": "Дополнительное снабжение минометного расчета боеприпасами",
+      "bonus": "14 минометных снарядов в серии",
+      "CR": 18000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "mortar1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mortar3",
+      "name": "Минометчик-эксперт III",
+      "function": "Шквал минометного огня по запросу",
+      "bonus": "25 минометных снарядов в серии",
+      "CR": 30000,
+      "GP": 155,
+      "SP": 7,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "mortar2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "mob_mods",
+      "name": "Облегчение материалов обвесов",
+      "function": "Использование легких сплавов и пластмасс в обвесах",
+      "bonus": "+1 к мобильности всех обвесов",
+      "CR": 0,
+      "GP": 0,
+      "SP": 1,
+      "BG": 0,
+      "class": 16,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rep1",
+      "name": "Ремонтник I",
+      "function": "Сокращение затрат на ремонт оружия за счет использования точных инструментов",
+      "bonus": "Cтоимость ремонта меньше на 10%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "mob_mods"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rep2",
+      "name": "Ремонтник II",
+      "function": "Сокращение затрат на ремонт оружия за счет принципа модульности",
+      "bonus": "Cтоимость ремонта меньше на 15%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "rep1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rep3",
+      "name": "Ремонтник III",
+      "function": "Сокращение затрат на ремонт оружия за счет стандартизации и подгонки деталей",
+      "bonus": "Cтоимость ремонта меньше на 20%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "rep2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rep4",
+      "name": "!Ремонтник IV",
+      "function": "Комплектация бойца полевым ремонтным комплектом",
+      "bonus": "Ремонт оружия между матчами во время игры",
+      "CR": 25000,
+      "GP": 45,
+      "SP": 7,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "rep3"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "unbreak",
+      "name": "Мастер-ремонтник",
+      "function": "Доступ бойца в сеть элиты оружейных специалистов",
+      "bonus": "-40% стоимости к неломаемой модификации оружия",
+      "CR": 0,
+      "GP": 0,
+      "SP": 7,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "rep4"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "colim_accr",
+      "name": "Юстировка коллиматоров",
+      "function": "Высокоточное выравнивание деталей и узлов коллиматорных прицелов",
+      "bonus": "+3 к точности коллиматоров",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "mob_mods"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rec_mods",
+      "name": "Балансировка обвесов",
+      "function": "Оптимальный подбор материалов и грамотная установка обвесов",
+      "bonus": "Отдача от всех обвесов -2",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "colim_accr",
+        "optics_accr"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "colim_zoom",
+      "name": "Голографические линзы",
+      "function": "Использованиея голографических линз для дополнительного эффекта приближения",
+      "bonus": "Дополнительный зум при прицеливании с коллиматорами",
+      "CR": 7000,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "colim_accr",
+        "optics_accr"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "optics_accr",
+      "name": "Пристрелка оптики",
+      "function": "Подстройка сетки оптики для достижения максимальной соосности",
+      "bonus": "Точность оптики +3",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "rec_mods",
+        "colim_zoom",
+        "accr_sil"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mob_sil",
+      "name": "Облегченный ПБС",
+      "function": "Использование легких сплавов в конструкции глушителей",
+      "bonus": "+2 к мобильности глушителей",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "rec_mods",
+        "accr_sil"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "nodam_sil",
+      "name": "Юстировка ПБС",
+      "function": "Компьютерный просчет камер и прокладок ПБС",
+      "bonus": "-75% штрафа к убойности от ПБС",
+      "CR": 20000,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "mob_sil",
+        "apammo"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "accr_sil",
+      "name": "Композитные материалы ПБС",
+      "function": "Замена материалов в областях повышенного давления",
+      "bonus": "+3 к точности ПБС",
+      "CR": 15000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "optics_accr",
+        "mob_sil",
+        "apammo"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "apammo",
+      "name": "Бронебойные боеприпасы",
+      "function": "Специальные пули с каленым бронебойным наконечником",
+      "bonus": "+20 к пробиваемости основного оружия",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 16,
+      "requirements": [
+        "nodam_sil",
+        "accr_sil"
+      ],
+      "rentPrice": [
+        90,
+        300,
+        900
+      ],
+      "rentTime": [
+        1,
+        5,
+        15
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "nvg",
+      "name": "nvg",
+      "function": "",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 16,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "fragarmor",
+      "name": "Противоосколочная защита",
+      "function": "Армированные вставки для защиты от осколков гранат и мин",
+      "bonus": "Урон от взрывчатки меньше на 45%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "rec2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "aimspeed1",
+      "name": "Тактическое передвижение",
+      "function": "Навыки грамотного и быстрого передвижения в режиме прицеливания",
+      "bonus": "Скорость передвижения в прицеливании выше на 20%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "operator_mg"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "aimspeed2",
+      "name": "Тактическое передвижение II",
+      "function": "Следущий этап тренировок тактического перемещения",
+      "bonus": "Увеличение скорости передвижения в прицеливании на 45%",
+      "CR": 30000,
+      "GP": 0,
+      "SP": 7,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "aimspeed1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rec2",
+      "name": "Пневмоприклад",
+      "function": "Приклад, снабженным скользящим пневматическим механизмом существенно снижает отдачу",
+      "bonus": "Отдача основного оружия меньше на 3 единиц",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 32,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rel_heavy",
+      "name": "Спец по тяжелому оружию",
+      "function": "Теория и практика работы с тяжелым оружием",
+      "bonus": "Скорость перезар. выше на 8 ед. если оружие тяжелое (моб. <45)",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "rec2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "sit_rec",
+      "name": "Гашение отдачи в присяде",
+      "function": "Техника стрельбы в присяде с максимальным гашением отдачи",
+      "bonus": "Отдача основного оружия в присяде меньше на 40%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "rel_mg1"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rel_mg1",
+      "name": "Уменьшение износа оружия",
+      "function": "Своевременный уход и контроль использования оружия уменьшает его износ",
+      "bonus": "Уменьшение износа оружия на 30%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "rec2"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rel_mg2",
+      "name": "rel_mg2",
+      "function": "",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 32,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "ammo",
+      "name": "Дополнительный боезапас",
+      "function": "Комплектация бойца дополнительными магазинами и патронами к основному оружию",
+      "bonus": "+2 маг. к основному (+30 патр. к дробовику)",
+      "CR": 20000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "rel_heavy"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "rec3",
+      "name": "Физическое гашение отдачи",
+      "function": "Специальная тренировка группы А направленная на методы гашения отдачи правильным удержанием оружия",
+      "bonus": "Отдача основного оружия меньше на 8 единиц",
+      "CR": 40000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "ammo"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "hp10",
+      "name": "Железное здоровье",
+      "function": "Усиленная физическая подготовка для бойца поддержки - разрушителя",
+      "bonus": "+10 единиц к общему здоровью",
+      "CR": 0,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "operator_mg"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "armor10",
+      "name": "Мускулатура",
+      "function": "Отличная физическая форма и железная мускулатура дает дополнительную защиту от легких повреждений",
+      "bonus": "+20 единиц брони",
+      "CR": 0,
+      "GP": 0,
+      "SP": 2,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "operator_mg"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "frag_id",
+      "name": "Сигнализатор опасности",
+      "function": "Инфракрасный детектор нахождения в опасной близости от гранат",
+      "bonus": "Индикация брошенных гранат на экране",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "fragarmor"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "longb_mg",
+      "name": "Баллистит",
+      "function": "Тип бездымного пороха применяемого в огнестрельном оружии",
+      "bonus": "Уменьшение яркости инверс. следа пули (трассера)",
+      "CR": 0,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "rel_heavy"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mob_mg",
+      "name": "mob_mg",
+      "function": "",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 32,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "mob_mg2",
+      "name": "mob_mg2",
+      "function": "",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 32,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "operator_mg",
+      "name": "Оператор тяжелого оружия",
+      "function": "Многочасовая практика работы разрушителем дает навык ускоренного передвижения с тяжелым оружием",
+      "bonus": "Мобильность +8 для тяжелого оружия (если мобильность <45)",
+      "CR": 30000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "sit_rec",
+        "longb_mg"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "stab",
+      "name": "Стабилизация огня",
+      "function": "Компенсация и уменьшение разброса при продолжительных очередях для основного оружия",
+      "bonus": "Уменьшение отдачи при длинных очередях",
+      "CR": 0,
+      "GP": 110,
+      "SP": 7,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "rec3"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "mast_dest",
+      "name": "Мастер-разрушитель",
+      "function": "За убийство гранатой любым человеком Вы получаете его половину опыта",
+      "bonus": "Дополнительный опыт за чужие убийства гранатами (+50%)",
+      "CR": 50000,
+      "GP": 0,
+      "SP": 6,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "stab"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "uniq_mg",
+      "name": "Уникальный пулемет",
+      "function": "Подтверждение профессиональных навыков в виде уникального пулемета",
+      "bonus": "ПКП Печенег",
+      "CR": 400000,
+      "GP": 775,
+      "SP": 3,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "mast_dest"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "efd",
+      "name": "Осколочная граната EFD",
+      "function": "Комплектация бойца одной осколочной гранатой. Максимальное количество гранат - 2 шт.",
+      "bonus": "+1 граната EFD",
+      "CR": 10000,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "fragarmor"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "efd2",
+      "name": "Дополнительная граната EFD",
+      "function": "Моментальная премиумная комплектация бойца гранатой efd",
+      "bonus": "+1 граната EFD",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 32,
+      "requirements": [],
+      "rentPrice": [
+        100,
+        300,
+        850
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "efd_throw",
+      "name": "Сила броска",
+      "function": "Тренировка силы броска гранаты",
+      "bonus": "Увеличение силы броска гранаты в 1.5 раза",
+      "CR": 30000,
+      "GP": 0,
+      "SP": 3,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "efd_dam"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "efd_dam",
+      "name": "Семтекс",
+      "function": "Замена штатной взрывчатки пластиковой взрывчаткой Semtex",
+      "bonus": "Увеличение урона от гранаты в 1.5 раза",
+      "CR": 0,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "efd"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "efd_radius",
+      "name": "Поражающие элементы",
+      "function": "Дополнительные поражающие элементы для увеличения радиуса поражения",
+      "bonus": "Увеличение радиуса поражения гранаты в 1.5 раза",
+      "CR": 130000,
+      "GP": 240,
+      "SP": 0,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "efd_throw"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "stopper",
+      "name": "Контроль психического состояния",
+      "function": "Психо-физическая тренировка игнорирования ранений",
+      "bonus": "Меньше разброс прицела при ранении на 50%",
+      "CR": 0,
+      "GP": 0,
+      "SP": 5,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "hp10"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "stop_ammo",
+      "name": "Останавливащие пули",
+      "function": "Утяжеленные пули с особой формой, обладающие повышенным останавливающим действием",
+      "bonus": "Больше разброс прицела при ранении вражеского бойца на 50%",
+      "CR": 35000,
+      "GP": 0,
+      "SP": 7,
+      "BG": 0,
+      "class": 32,
+      "requirements": [
+        "armor10"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "car_block",
+      "name": "Блокировка профиля",
+      "function": "Блокировка вашего профиля от просмотра другими игроками",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        20,
+        40,
+        375
+      ],
+      "rentTime": [
+        5,
+        15,
+        180
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_remove",
+      "name": "!Удаление из рейтинга",
+      "function": "Удаление вашей позиции из рейтинга",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        10,
+        20,
+        35
+      ],
+      "rentTime": [
+        5,
+        15,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_suicide",
+      "name": "Контракт со смертью",
+      "function": "Отсутствие штрафа за суицид",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        10,
+        25,
+        80
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_streak12",
+      "name": "Серийный опыт",
+      "function": "Дополнительный опыт за серии убийств. Складывается с другими ускорителями опыта",
+      "bonus": "Опыт за серии убийств x1.5",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        20,
+        40,
+        145
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_streak2",
+      "name": "car_streak2",
+      "function": "",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": false
+    },
+    {
+      "type": "car_night2",
+      "name": "Ночной сбор опыта",
+      "function": "При игре в ночное время суток (с 2.00-8.00 по МСК) - бонус опыта. Складывается с другими ускорителями опыта",
+      "bonus": "+30% к заработанному опыту в матче",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        75,
+        150,
+        300
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_expbonus1",
+      "name": "Множитель оружейного опыта",
+      "function": "Увеличивает опыт, получаемый в метауровни и MP, в два раза",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        30,
+        140,
+        350
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_expbonus2",
+      "name": "Налог на опыт",
+      "function": "Все игроки платят вам процент от полученного ими опыта, но при условии что вы сделали минимум 5 убийств",
+      "bonus": "Дополнительные 1.5% от суммы опыта всех игроков",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        30,
+        140,
+        350
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_expbonus3",
+      "name": "Уникальный ПП Оружейника",
+      "function": "",
+      "bonus": "Подтверждение профессиональных навыков в виде уникального ПП",
+      "CR": 250000,
+      "GP": 155,
+      "SP": 1,
+      "BG": 0,
+      "class": 64,
+      "requirements": [
+        "nodam_sil"
+      ],
+      "rentPrice": [],
+      "rentTime": [],
+      "isPremium": true
+    },
+    {
+      "type": "car_contr",
+      "name": "Спец по контрактам",
+      "function": "Ускорение выполнения контрактов в 2 раза",
+      "bonus": "Множитель выполнения контрактов x2",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        100,
+        200,
+        500
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_exp2",
+      "name": "Двойной опыт",
+      "function": "Ускорение получения очков опыта в два раза. Складывается с другими ускорителями опыта",
+      "bonus": "Множитель опыта x2",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        20,
+        57,
+        165
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_exp3",
+      "name": "Тройной опыт",
+      "function": "Ускорение получения очков опыта в три раза. Складывается с другими ускорителями опыта, но заменяет двойной опыт, если он куплен",
+      "bonus": "Множитель опыта X3",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        30,
+        108,
+        330
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_wtask",
+      "name": "Спец по w-task",
+      "function": "Ускорение выполнения оружейных заданий (w-task) в два раза",
+      "bonus": "Множитель выполнения w-task x2",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        30,
+        50,
+        250
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_ach",
+      "name": "Спец по достижениям",
+      "function": "Ускорение выполнения достижений в два раза",
+      "bonus": "Множитель выполнения достижений x2",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        25,
+        55,
+        225
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_usec",
+      "name": "!Убийца USEC",
+      "function": "Знания слабых мест USEC позволяет наносить им больше повреждений",
+      "bonus": "на 10% больше повреждений команде USEC",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        20,
+        40,
+        145
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_bear",
+      "name": "!Убийца BEAR",
+      "function": "Знания слабых мест BEAR позволяет наносить им больше повреждений",
+      "bonus": "на 10% больше повреждений команде BEAR",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        20,
+        40,
+        145
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_sp",
+      "name": "!Спец по навыкам",
+      "function": "Дополнительное очко умений SP каждые 5 уровней. Начинает работать только со времени покупки умения",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        90,
+        195,
+        500
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_health",
+      "name": "Близость смерти",
+      "function": "Чем меньше здоровья (<20) - тем больше получаемого опыта",
+      "bonus": "от 1.1 до 2.2x получаемого опыта",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        25,
+        55,
+        215
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_night",
+      "name": "Ночной воин",
+      "function": "При игре в ночное время суток (с 2.00-8.00) - бонус в кредитах",
+      "bonus": "+30% кредитов от заработанной суммы в матче",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        40,
+        65,
+        245
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_weap",
+      "name": "!Торговец",
+      "function": "Навыки бывалого торговца позволяют получать скидку на оружие за кредиты",
+      "bonus": "Оружие за кредиты дешевле на 20 процентов",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        45,
+        75,
+        300
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_immortal",
+      "name": "!Неприкасаемый",
+      "function": "5-и секундная неуязвимость после возрождения",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        45,
+        75,
+        300
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "car_respawn",
+      "name": "Быстрый респаун",
+      "function": "Сокращение времени между возрождениями (в НЕраундовых играх)",
+      "bonus": "",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        25,
+        55,
+        200
+      ],
+      "rentTime": [
+        1,
+        5,
+        30
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "spec_mp5",
+      "name": "Уникальный пистолет-пулемет",
+      "function": "Промежуточное эксклюзивное оружие для разведчика в блоке оружия SPEC. Самое тихое оружие в игре",
+      "bonus": "моментальный доступ к новому оружию",
+      "CR": 100000,
+      "GP": 0,
+      "SP": 4,
+      "BG": 0,
+      "class": 4,
+      "requirements": [
+        "mob2"
+      ],
+      "rentPrice": null,
+      "rentTime": null,
+      "isPremium": false
+    },
+    {
+      "type": "lp_gain",
+      "name": "!Бонус за победу в лиге",
+      "function": "{lp_gain_function}",
+      "bonus": "{lp_gain_bonus}",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        15
+      ],
+      "rentTime": [
+        1
+      ],
+      "isPremium": true
+    },
+    {
+      "type": "lp_protect",
+      "name": "!Уменьшение штрафа в лиге",
+      "function": "{lp_protect_function}",
+      "bonus": "{lp_protect_bonus}",
+      "CR": 0,
+      "GP": 0,
+      "SP": 0,
+      "BG": 0,
+      "class": 64,
+      "requirements": [],
+      "rentPrice": [
+        15
+      ],
+      "rentTime": [
+        1
+      ],
+      "isPremium": true
+    }
+  ]
+}
