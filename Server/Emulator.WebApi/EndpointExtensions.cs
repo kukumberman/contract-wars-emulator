@@ -1,7 +1,21 @@
-﻿namespace Emulator.WebApi;
+﻿using Emulator.WebApi.Commands;
+using Emulator.WebApi.Core;
+using Emulator.WebApi.Extensions;
 
-public static class EndpointExtensions
+namespace Emulator.WebApi;
+
+internal static class EndpointExtensions
 {
+    private static readonly IReadOnlyDictionary<string, Type> idToTypeMap = new Dictionary<
+        string,
+        Type
+    >
+    {
+        { "foobar", typeof(FoobarCommandHandler) },
+    };
+
+    private static IReadOnlyDictionary<string, RequestDelegate> idToDelegateMap = null!;
+
     public static IEndpointRouteBuilder MapJsonPlaceholderRoutes(
         this IEndpointRouteBuilder endpoints
     )
@@ -96,6 +110,53 @@ public static class EndpointExtensions
                 return Results.Ok(instance);
             }
         );
+
+        return endpoints;
+    }
+
+    public static IEndpointRouteBuilder MapExampleRequestDelegateHandlers(
+        this IEndpointRouteBuilder endpoints,
+        IServiceProvider serviceProvider
+    )
+    {
+        var requestDelegateFactoryOptions = new RequestDelegateFactoryOptions()
+        {
+            ThrowOnBadRequest = true,
+            ServiceProvider = serviceProvider,
+        };
+
+        var builder = new RequestDelegateBuilder(requestDelegateFactoryOptions);
+
+        idToDelegateMap = builder.BuildDictionary(idToTypeMap);
+
+        endpoints.MapGet(
+            "/MapExampleRequestDelegateHandlers-1",
+            async (string action, HttpContext context) =>
+            {
+                if (idToDelegateMap.TryGetValue(action, out var requestDelegate))
+                {
+                    await requestDelegate.Invoke(context);
+
+                    return Results.Empty;
+                }
+
+                return Results.NotFound();
+            }
+        );
+
+        endpoints
+            .MapGet(
+                "/MapExampleRequestDelegateHandlers-2",
+                EmulatedRouteHandler.Create("action", idToDelegateMap)
+            )
+            .AddOpenApiOperationTransformer(
+                (operation, context, ct) =>
+                {
+                    operation.WithRequiredQueryParameter("action");
+
+                    return Task.CompletedTask;
+                }
+            );
 
         return endpoints;
     }
