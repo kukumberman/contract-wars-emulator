@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Http.Extensions;
 
 namespace Emulator.WebApi
 {
+    [Obsolete]
     public sealed class CustomRequestLoggingMiddleware
     {
         private readonly RequestDelegate _next;

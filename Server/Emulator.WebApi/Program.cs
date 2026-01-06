@@ -1,8 +1,27 @@
 using Emulator.WebApi;
 using Emulator.WebApi.Services;
 using Scalar.AspNetCore;
+using Serilog;
+using Serilog.Formatting.Compact;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Host.UseSerilog(
+    (context, loggerConfiguration) =>
+    {
+        loggerConfiguration.WriteTo.Console();
+
+        var rollingInterval = RollingInterval.Day;
+
+        loggerConfiguration.WriteTo.File(
+            new RenderedCompactJsonFormatter(),
+            "logs/log-.json",
+            rollingInterval: rollingInterval
+        );
+
+        loggerConfiguration.WriteTo.File("logs/log-.txt", rollingInterval: rollingInterval);
+    }
+);
 
 builder.Services.AddSingleton<JsonPlaceholder>();
 builder.Services.AddSingleton<MyTimeService>();
@@ -21,8 +40,6 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-
-app.UseMiddleware<CustomRequestLoggingMiddleware>();
 
 app.MapGet("/", () => "Hello World");
 
