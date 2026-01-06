@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Contract Wars Calculator Online for SP, GP, and CR - Skill Calculator</title>
+    <meta name="description" content="Calculate SP, GP, and CR for Contract Wars. Try our online skill calculator for this FPS game." />
+    <meta name="keywords" content="contract wars calculator, skill calculator, contract wars FPS" />
+    <meta property="og:title" content="Contract Wars Calculator Online for SP, GP, and CR - Skill Calculator" />
+    <meta property="og:image" content="http://contract-wars-calculator.net/assets/ogimage.png" />
+    <meta name="robots" content="index, follow, NOODP" />
+    <meta name="googlebot" content="index, follow, NOODP" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link href="cw.min.css" media="screen" rel="stylesheet" type="text/css" />
+    <link href="assets.css" media="screen" rel="stylesheet" type="text/css" />
+    <!-- <script src="https://apis.google.com/js/platform.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R3Y4KJXS7C"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-R3Y4KJXS7C');
+    </script>
+  	<meta name="google-adsense-account" content="ca-pub-8937265532715947">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8937265532715947"
+     crossorigin="anonymous"></script> -->
+</head>
+<body class="no-select">
+  	<!-- style youtube boton -->
+<style>
+  /* Estilos para el contenedor principal */
+  .subscribe-container {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  /* Estilos para cada elemento de suscripción */
+  .subscribe-item {
+    display: inline-block;
+    margin: 0 10px;
+  }
+</style>
+	<!-- BEGIN WAYBACK TOOLBAR INSERT -->
+	<style type="text/css">
+		body {
+				         margin-top:0 !important;
+				         padding-top:0 !important;
+				         /*min-width:800px !important;*/
+				         }
+				         div.advertisement {
+				            border: 1px solid black; /* establece el borde con un ancho de 1px y color negro */
+				            box-sizing: border-box; /* incluye el borde en el ancho y altura del elemento */
+				            width: 80%; /* establece el ancho del elemento en un cuarto del ancho del contenedor padre */
+				            padding: 10px; /* establece un relleno interno de 10px */
+				            margin-left: auto;
+				            margin-right: auto;
+				            }
+				
+		
+	</style>
+	<!-- END WAYBACK TOOLBAR INSERT -->
+	<div id="top" class="bar bar-top">
+		<div class="bar-inner clr">
+			<img src="assets/cw_logo.png" alt="Contract Wars Calculator" class="logo" id="logo" width="225" height="36" />
+			<span id="full-screen-button" class="full-screen-button button" data-bind="click: fullScreen, clickBubble: false"><i class="sprite"></i></span>
+			<h2 class="inside-panel-header" style="display: none">Contract Wars Calculator</h2>
+		</div>
+	</div>
+	<!-- / top-bar -->
+	<h1 class="vh">Contract Wars Calculator</h1>
+	</div>
+	<div class="main-wrapper wrapper" data-bind="css:{'full': !userPanelActive()}">
+		<div class="main-wrapper-inner clr">
+			<noscript>
+               <div class="outside-panel no-js-panel">
+                  <div class="outside-panel-inner clr">
+                     <div class="inside-panel">
+                        <div class="inside-panel-inner clr">
+                           <p>Contract Wars Calculator</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- / no-js-panel -->
+            </noscript>
+			<div id="loader" class="loader" data-bind="visible: false">
+				<p>Loading...</p>
+			</div>
+			<div class="right-wrapper wrapper" style="display: none" data-bind="visible: true">
+				<div class="wrapper-inner clr">
+					<div id="user-panel" class="user-panel outside-panel">
+						<div class="outside-panel-inner clr">
+							<div class="save-panel inside-panel" data-bind="css: {'active': saveActive}">
+								<div class="inside-panel-inner clr">
+
+									<h2 class="inside-panel-header">Save profile</h2>
+									<div class="panel-body margin-bottom clr">
+										<input type="text" id="save" name="save" class="text profile-text" data-bind="value: saveValue" autocapitalize="off" autocorrect="off" />
+										<div class="user-action">
+											<span class="button gray-button margin-right float-left" id="copy">Copy</span>
+											<span class="button gray-button margin-right float-left" data-bind="click: saveSelect, clickBubble: false">Select</span>
+											<span class="button gray-button margin-left float-right" data-bind="click: saveClose, clickBubble: false">Close</span>
+										</div>
+									</div>
+									<p class="message" data-bind="text: saveMessage"></p>
+								</div>
+							</div>
+							<div class="load-panel inside-panel" data-bind="css: {'active': loadActive}">
+								<div class="inside-panel-inner clr">
+
+									<h2 class="inside-panel-header">Load profile</h2>
+									<div class="panel-body margin-bottom clr">
+										<input type="text" id="load" name="load" class="text profile-text" data-bind="value: loadValue" autocapitalize="off" autocorrect="off" placeholder="Enter your profile" />
+										<div class="user-action">
+											<span class="button gray-button margin-right float-left" data-bind="click: loadSkills, clickBubble: false">Load</span>
+											<span class="button gray-button margin-right float-left" data-bind="click: loadReset, clickBubble: false">Clear</span>
+											<span class="button gray-button margin-left float-right" data-bind="click: loadClose, clickBubble: false">Close</span>
+										</div>
+									</div>
+									<p class="message" data-bind="text: loadMessage"></p>
+								</div>
+							</div>
+							<div class="user-options-wrapper" data-bind="css: {'inactive': (saveActive()||loadActive())}">
+								<div class="total-price-panel inside-panel">
+									<div class="inside-panel-inner clr">
+										<span id="close-panel" class="close-panel" data-bind="click: closeUserPanel, clickBubble: false">
+
+
+
+<span class="arrow"></span>
+										</span>
+										<dl class="price-big clr">
+											<dt><i class="sprite sprite-0"></i></dt>
+											<dd class="price-big-sp" data-bind="text: totalSp"></dd>
+											<dt><i class="sprite sprite-1"></i></dt>
+											<dd class="price-big-gp" data-bind="text: totalGp"></dd>
+											<dt><i class="sprite sprite-2"></i></dt>
+											<dd class="price-big-cr" data-bind="text: totalCr"></dd>
+										</dl>
+									</div>
+								</div>
+								<!-- / total-price-panel -->
+								<div class="total-class-panel inside-panel">
+									<div class="inside-panel-inner clr">
+										<dl id="total-class" class="class-stats clr" data-bind="foreach: currentPlayerClass">
+											<dt data-bind="css: {'active':current}"><i class="sprite" data-bind="css: $root.spriteClass($index())"></i></dt>
+											<dd class="class-stats-0" data-bind="text: total, css: {'active':current}"></dd>
+										</dl>
+									</div>
+								</div>
+								<!-- / total-class-panel -->
+								<div class="player-stats-panel inside-panel">
+									<div class="inside-panel-inner clr">
+										<dl class="player-stats clr">
+											<dt><i class="sprite sprite-0"></i></dt>
+											<dd class="stat-0" data-bind="text: totalHealth"></dd>
+											<dt><i class="sprite sprite-1"></i></dt>
+											<dd class="stat-1" data-bind="text: totalArmor"></dd>
+										</dl>
+									</div>
+								</div>
+								<!-- / player-stats-panel -->
+								<div class="hover-wrapper clr">
+									<div class="description-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 id="skill-name" class="inside-panel-header" data-bind="text: hoverName"></h2>
+											<div class="panel-bonus clr">
+												<div id="description-panel-asset" class="panel-asset" data-bind="style: {backgroundImage: hoverImage, backgroundPosition: hoverImagePosition}"></div>
+												<div id="skill-description" class="panel-body" data-bind="text: hoverDescription"></div>
+											</div>
+											<dl class="price-small clr">
+												<dt><i class="sprite sprite-0" data-bind="visible: renderHoverPriceSp"></i></dt>
+												<dd class="price-small-sp" data-bind="visible: renderHoverPriceSp, text: hoverPriceSp"></dd>
+												<dt><i class="sprite sprite-1"></i></dt>
+												<dd class="price-small-gp" data-bind="text: hoverPriceGp"></dd>
+												<dt><i class="sprite sprite-2"></i></dt>
+												<dd class="price-small-cr" data-bind="text: hoverPriceCr"></dd>
+											</dl>
+										</div>
+									</div>
+									<!-- / description-panel -->
+									<div id="empty-panel" class="empty-panel inside-panel" data-bind="css:{'wtask': renderWtask, 'form':renderForm}">
+										<div class="inside-panel-inner clr">
+											<!-- ko if: renderForm -->
+											<div class="panel-body clr">
+												<input type="text" class="text countdown-text" name="countdown" id="countdown" data-bind="value: pointsLeft" maxlength="3" placeholder="Amount of Points to spend" />
+												<span class="button clear-button" data-bind="click: resetPointsLeft, clickBubble: false"><i class="sprite sprite-0"></i></span>
+											</div>
+											<!-- /ko -->
+											<!-- ko if: renderWtask -->
+											<div class="panel-body clr">
+												<h2 class="inside-panel-header">W-TASK</h2>
+												<dl class="task-weapon-stats weapon-stats no-margin clr">
+													<dt><i class="sprite sprite-0"></i><span>Accuracy:</span></dt>
+													<dd class="plus" data-bind="text: wtaskAccuracy, css:{'green': wtaskAccuracy() > 0 }"></dd>
+													<dt><i class="sprite sprite-1"></i><span>Recoil:</span></dt>
+													<dd data-bind="text:wtaskRecoil, css:{'green':wtaskRecoil() < 0}"></dd>
+													<dt><i class="sprite sprite-4"></i><span>Mobility:</span></dt>
+													<dd data-bind="text:wtaskMobility, css:{'red':wtaskMobility() < 0}"></dd>
+													<dt><i class="sprite sprite-2"></i><span>Damage:</span></dt>
+													<dd data-bind="text:wtaskDamage, css:{'red':wtaskDamage() < 0}"></dd>
+													<dt><i class="sprite sprite-6"></i><span>Penetration:</span></dt>
+													<dd data-bind="text:wtaskPenetration"></dd>
+												</dl>
+											</div>
+											<!-- /ko -->
+										</div>
+									</div>
+									<!-- / empty-panel -->
+								</div>
+								<div class="stats-wrapper clr">
+									<div id="primary-weapon-panel" class="primary-weapon-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 class="inside-panel-header">Primary:</h2>
+											<div class="panel-body clr">
+												<dl class="weapon-stats clr" data-bind="foreach: {data: primarySkillModifiers, as: 'primary'}">
+													<dt><i class="sprite" data-bind="css: $root.spriteClass($index())"></i><span data-bind="text: primary.name"></span></dt>
+													<dd data-bind="text: primary.total(), css: {'updated': primary.updated,  'green': primary.updated,'plus': primary.total() > 0}"></dd>
+												</dl>
+											</div>
+										</div>
+									</div>
+									<!-- / primary-weapon-panel -->
+									<div id="secondary-weapon-panel" class="secondary-weapon-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 class="inside-panel-header">Secondary:</h2>
+											<div class="panel-body clr">
+												<dl class="weapon-stats clr" data-bind="foreach: {data: secondarySkillModifiers, as: 'secondary'}">
+													<dt><i class="sprite" data-bind="css: $root.spriteClass($index())"></i><span data-bind="text: secondary.name"></span></dt>
+													<dd data-bind="text: secondary.total(), css: {'updated': secondary.updated,  'green': secondary.updated,'plus': secondary.total() > 0}"></dd>
+												</dl>
+											</div>
+										</div>
+									</div>
+									<!-- / secondary-weapon-panel -->
+								</div>
+								<div class="reset-panel inside-panel">
+									<div class="inside-panel-inner clr">
+										<!-- ko if: renderReset -->
+										<dl class="price-small clr">
+											<dt></dt>
+											<dd class="reset-dd">Reset:</dd>
+											<dt><i class="sprite sprite-1"></i></dt>
+											<dd class="price-small-gp" data-bind="text: resetGP"></dd>
+											<dt>or <i class="sprite sprite-2"></i></dt>
+											<dd class="price-small-cr" data-bind="text: resetCR"></dd>
+										</dl>
+										<!-- /ko -->
+										<!-- ko if: renderTotal -->
+										<dl class="price-small clr">
+											<dt></dt>
+											<dd class="reset-dd">Total:</dd>
+											<dt><i class="sprite sprite-1"></i></dt>
+											<dd class="price-small-gp" data-bind="text: totalGp"></dd>
+											<dt>and <i class="sprite sprite-2"></i></dt>
+											<dd class="price-small-cr" data-bind="text: (totalCr() + resetCR())"></dd>
+										</dl>
+										<!-- /ko -->
+									</div>
+								</div>
+								<!-- / reset-panel -->
+							</div>
+							<div class="extras-panel inside-panel last">
+								<div class="inside-panel-inner clr">
+									<span class="button gray-button to-top-button margin-right float-left" data-bind="click: scrollToTop, clickBubble: false">to top</span>
+									<span class="button gray-button options margin-right float-left" data-bind="visible: (!saveActive() &amp;&amp; !loadActive()),click: toggleOptions, clickBubble: false"><i class="sprite"></i></span>
+									<span class="button gray-button save-button margin-right float-left" data-bind="visible: (!saveActive() &amp;&amp; !loadActive()),click: saveSkills, clickBubble: false, css : {'active': anySkillActive}">Save</span>
+									<span class="button gray-button margin-right float-left" data-bind="visible: (!saveActive() &amp;&amp; !loadActive()),click: loadPanel, clickBubble: false">Load</span>
+									<span id="reset-button" class="button reset-button" data-bind="click: resetAll, clickBubble: false"><i class="sprite"></i>
+                              </span>
+								</div>
+							</div>
+							<!-- / extras-panel -->
+							<div class="options-panel inside-panel last" data-bind="visible: optionsActive">
+								<div class="inside-panel-inner clr">
+									<span class="button gray-button" data-bind="click: togglePanels, clickBubble: false, text: weaponsActive()"></span>
+									<span class="button gray-button task-button" data-bind="click: taskAllWeapons, clickBubble: false, text: taskButton"></span>
+									<span class="button gray-button skills-button" data-bind="click: classPanelToggle, clickBubble: false, text: skillsButton"></span>
+								</div>
+							</div>
+							<!-- / options-panel -->
+						</div>
+						<!-- / Youtube Chanel -->
+                        <div class="subscribe-container">
+                          <div class="subscribe-item">
+                            <div class="g-ytsubscribe" data-channelid="UCMI5YRIDgRdS7l2u95Qz1tw" data-layout="full" data-count="default"></div>
+                          </div>
+                          <div class="subscribe-item">
+                            <div class="g-ytsubscribe" data-channelid="UCo_NixRNs39FpIkG5JLM8GA" data-layout="full" data-count="default"></div>
+                          </div>
+                        </div>
+
+
+					</div>
+
+					<!-- / user-panel -->
+					<img id="usec" class="usec" src="assets/usec.png" data-src="assets/usec.png" alt="Contract Wars Calculator" width="469" height="319" />
+					<div id="open-panel" class="open-panel" data-bind="click: openUserPanel, clickBubble: false"><span class="arrow"></span>
+					</div>
+
+				</div>
+
+			</div>
+			<!-- / right-wrapper -->
+			<div class="left-wrapper wrapper" style="display: none" data-bind="visible: true">
+				<div class="wrapper-inner clr">
+					<div id="skills-panel" class="skills-panel" style="display: none" data-bind="visible: true">
+						<div class="skills-panel-inner clr">
+							<div class="class-panel outside-panel class-0">
+								<div class="outside-panel-inner clr">
+									<div class="skill-tree-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 class="class-header" data-bind="event: {click: $root.classPanelToggle, clickBubble: false}, css:{'active': classPanelActive}"><i class="sprite"></i> <span>Scout</span><span class="arrow"></span></h2>
+											<div class="skill-tree-wrapper" data-bind="visible: classPanelActive">
+												<ul id="skill-tree-0" class="skill-tree skill-tree-0" data-bind="foreachWithLength:scout">
+													<li data-bind="attr:{'id': $root.skillPanelId($context)}, css: $root.skillPanelClass($context)"> <span class="skill inactive" data-bind="attr:{'data-tooltip':tooltip, 'data-id':$index()}, event: {'mousedown':$parent.grabOn ,'mouseup':$parent.grabOff ,'mouseout':$parent.grabOff, 'mouseover': $parent.skillHoverOn, click: $parent.skillClick, clickBubble: false}, css:{ 'active': active, 'available': available}"><span class="vh" data-bind="text: skillFullName"></span></span>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<!-- / skill-tree-panel -->
+								</div>
+							</div>
+							<!-- / class -->
+							<div class="class-panel outside-panel class-1">
+								<div class="outside-panel-inner clr">
+									<div class="skill-tree-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 class="class-header" data-bind="event: {click: $root.classPanelToggle, clickBubble: false}, css:{'active': classPanelActive}"><i class="sprite"></i> <span>Assault</span><span class="arrow"></span></h2>
+											<div class="skill-tree-wrapper" data-bind="visible: classPanelActive">
+												<ul id="skill-tree-1" class="skill-tree skill-tree-1" data-bind="foreachWithLength:assault">
+													<li data-bind="attr:{'id': $root.skillPanelId($context)}, css: $root.skillPanelClass($context)"> <span class="skill inactive" data-bind="attr:{'data-tooltip':tooltip, 'data-id':$index()}, event: {'mousedown':$parent.grabOn ,'mouseup':$parent.grabOff ,'mouseout':$parent.grabOff, 'mouseover': $parent.skillHoverOn, click: $parent.skillClick, clickBubble: false}, css:{ 'active': active, 'available': available}"><span class="vh" data-bind="text: skillFullName"></span></span>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<!-- / skill-tree-panel -->
+								</div>
+							</div>
+							<!-- / class -->
+							<div class="class-panel outside-panel class-2">
+								<div class="outside-panel-inner clr">
+									<div class="skill-tree-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 class="class-header" data-bind="event: {click: $root.classPanelToggle, clickBubble: false}, css:{'active': classPanelActive}"><i class="sprite"></i> <span>Destroyer</span><span class="arrow"></span></h2>
+											<div class="skill-tree-wrapper" data-bind="visible: classPanelActive">
+												<ul id="skill-tree-2" class="skill-tree skill-tree-2" data-bind="foreachWithLength: destroyer">
+													<li data-bind="attr:{'id': $root.skillPanelId($context)}, css: $root.skillPanelClass($context)"> <span class="skill inactive" data-bind="attr:{'data-tooltip':tooltip, 'data-id':$index()}, event: {'mousedown':$parent.grabOn ,'mouseup':$parent.grabOff ,'mouseout':$parent.grabOff, 'mouseover':$parent.skillHoverOn, click: $parent.skillClick, clickBubble: false}, css:{ 'active': active, 'available': available}"><span class="vh" data-bind="text: skillFullName"></span></span>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<!-- / skill-tree-panel -->
+								</div>
+							</div>
+							<!-- / class -->
+							<div class="class-panel outside-panel class-3">
+								<div class="outside-panel-inner clr">
+									<div class="skill-tree-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 class="class-header" data-bind="event: {click: $root.classPanelToggle, clickBubble: false}, css:{'active': classPanelActive}"><i class="sprite"></i> <span>Sniper</span><span class="arrow"></span></h2>
+											<div class="skill-tree-wrapper" data-bind="visible: classPanelActive">
+												<ul id="skill-tree-3" class="skill-tree skill-tree-3" data-bind="foreachWithLength:sniper">
+													<li data-bind="attr:{'id': $root.skillPanelId($context)}, css: $root.skillPanelClass($context)"> <span class="skill inactive" data-bind="attr:{'data-tooltip':tooltip, 'data-id':$index()}, event: {'mousedown':$parent.grabOn ,'mouseup':$parent.grabOff ,'mouseout':$parent.grabOff,'mouseover': $parent.skillHoverOn, click: $parent.skillClick, clickBubble: false}, css:{ 'active': active, 'available': available}"><span class="vh" data-bind="text: skillFullName"></span></span>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<!-- / skill-tree-panel -->
+								</div>
+							</div>
+							<!-- / class -->
+							<div class="class-panel outside-panel class-4">
+								<div class="outside-panel-inner clr">
+									<div class="skill-tree-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 class="class-header" data-bind="event: {click: $root.classPanelToggle, clickBubble: false}, css:{'active': classPanelActive}"><i class="sprite"></i> <span>Gunsmith</span><span class="arrow"></span></h2>
+											<div class="skill-tree-wrapper" data-bind="visible: classPanelActive">
+												<ul id="skill-tree-4" class="skill-tree skill-tree-4" data-bind="foreachWithLength: gunsmith">
+													<li data-bind="attr:{'id': $root.skillPanelId($context)}, css: $root.skillPanelClass($context)"> <span class="skill inactive" data-bind="attr:{'data-tooltip':tooltip, 'data-id':$index()}, event: {'mousedown':$parent.grabOn ,'mouseup':$parent.grabOff ,'mouseout':$parent.grabOff, 'mouseover': $parent.skillHoverOn, click: $parent.skillClick, clickBubble: false}, css:{ 'active': active, 'available': available}"><span class="vh" data-bind="text: skillFullName"></span></span>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<!-- / skill-tree-panel -->
+								</div>
+							</div>
+							<!-- / class -->
+							<div class="class-panel outside-panel class-5">
+								<div class="outside-panel-inner clr">
+									<div class="skill-tree-panel inside-panel">
+										<div class="inside-panel-inner clr">
+											<h2 class="class-header" data-bind="event: {click: $root.classPanelToggle, clickBubble: false}, css:{'active': classPanelActive}"><i class="sprite"></i> <span>Clan</span><span class="arrow"></span></h2>
+											<div class="skill-tree-wrapper" data-bind="visible: classPanelActive">
+												<ul id="skill-tree-5" class="skill-tree skill-tree-5" data-bind="foreachWithLength:clan">
+													<li data-bind="attr:{'id': $root.skillPanelId($context)}, css: $root.skillPanelClass($context)"> <span class="skill inactive" data-bind="attr:{'data-id':$index()}, event: {'mousedown':$parent.grabOn ,'mouseup':$parent.grabOff ,'mouseout':$parent.grabOff, 'mouseover': $parent.skillHoverOn, click: $parent.skillClick, clickBubble: false}, css:{ 'active': active, 'available': available}"><span class="vh" data-bind="text: skillFullName"></span></span>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<!-- / skill-tree-panel -->
+								</div>
+							</div>
+							<!-- / class -->
+						</div>
+					</div>
+					<!-- / skills-panel -->
+					<div id="weapons-tier-panel" class="weapons-tier-panel" style="display: none" data-bind="visible: true">
+						<div class="weapons-tier-panel-inner clr" data-bind="event: {'mouseover': $root.weaponsHoverOn, 'mouseout':$root.weaponsHoverOff}">
+							<div class="all" data-bind="visible: showAllWeapons">
+								<ul data-bind="foreach: {data: tiers, as: 'tier'}">
+
+									<li>
+										<div data-bind="attr:{'class': 'weapon-tier tier-'+ tier.id}">
+											<div class="weapon-tier-inner clr">
+												<h2 class="tier-header" data-bind="click: $root.togglePanel, clickBubble: false, css:{'active' : tier.active}"><span data-bind="text:tier.name"></span><span class="arrow"></span></h2>
+												<ul data-bind="foreach: {data: $root.types, as: 'type'}, visible: tier.active">
+													<li>
+														<div class="weapon-type" data-bind="{css: 'type-' + type.id}">
+															<div class="weapon-type-inner clr">
+																<ul class="weapon-type-list" data-bind="foreach: {data: $root.weapons, as: 'weapon'}">
+																	<!-- ko if: $root.renderWeapons($context) -->
+																	<li data-bind="event: {'mousedown':$root.grabOn ,'mouseup':$root.grabOff ,'mouseout':$root.grabOff}">
+																		<div class="weapon-panel inside-panel" data-bind="attr: {'data-id': weapon.id}, event: {'mouseover': $root.weaponHoverOn, 'mouseout':$root.weaponHoverOff, click: $root.weaponClick, clickBubble: false}, css:{'active': weapon.active, 'available': weapon.available, 'grab': weapon.available}">
+																			<div class="inside-panel-inner clr">
+																				<h2 class="weapon-header" data-bind="text: weapon.currentName"></h2>
+																				<div class="asset" data-bind="style: {backgroundImage: $root.toggleWeaponAsset(weapon)}"></div>
+																				<dl class="weapon-stats main-stats margin-bottom clr" data-bind="foreach: {data: weapon.stats, as: 'stat' }">
+																					<dt><i class="sprite" data-bind="css: $root.spriteClass(stat.id)"></i><span data-bind="text: stat.name"></span></dt>
+																					<dd><span class="progress" data-bind="css:{'more': $root.isStatMore(stat), 'less': $root.isStatLess(stat)}"><span class="base-progress" data-bind="style: {width: $root.baseProgressBar(stat)}"></span>
+																						<span class="progress-indicator" data-bind="style: {width: $root.progressBar(stat)}"></span>
+																						</span><span class="total" data-bind="text: stat.total(), css:{'more': $root.isStatMore(stat), 'less': $root.isStatLess(stat)}"></span>
+																					</dd>
+																				</dl>
+																				<ul class="weapon-range margin-bottom clr">
+																					<li class="range range-0" data-bind="text: weapon.currentMaxDamage()"></li>
+																					<li class="range range-1" data-bind="text: weapon.currentMinDamage()"></li>
+																					<li class="range range-2" data-bind="text: weapon.currentMinDistance()"></li>
+																					<li class="range range-3" data-bind="text: weapon.currentMaxDistance()"></li>
+																				</ul>
+																				<div class="has-task"></div>
+																				<dl class="weapon-attachments weapon-stats no-margin clr">
+																					<dt><span>Silencer:</span></dt>
+																					<dd data-bind="css: {'yes':weapon.currentSilencer(), 'no':!weapon.currentSilencer()}"></dd>
+																					<dt><span>Collimator:</span></dt>
+																					<dd data-bind="css: {'yes':weapon.currentCollimator(), 'no':!weapon.currentCollimator()}"></dd>
+																					<dt><span>Optical sight:</span></dt>
+																					<dd data-bind="css: {'yes':weapon.currentOptics(), 'no':!weapon.currentOptics()}"></dd>
+																					<dt><span>Laser dot:</span></dt>
+																					<dd data-bind="css: {'yes':weapon.currentLaser(), 'no':!weapon.currentLaser()}"></dd>
+																				</dl>
+																			</div>
+																		</div>
+																	</li>
+																	<!-- /ko -->
+																</ul>
+															</div>
+														</div>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<!-- / about-panel -->
+				</div>
+			</div>
+			<!-- / left-wrapper -->
+		</div>
+	</div>
+	<!-- / main-wrapper -->
+	<br>
+	<div id="bottom" class="bar bar-bottom">
+		<div class="bar-inner clr">
+			<div>
+				<a class="button gray-button" href="https://www.youtube.com/channel/UCMI5YRIDgRdS7l2u95Qz1tw"> Reconstruida por contract wars - SuNDL </a>
+				<a class="button gray-button" style="float: right;" href="https://www.contractwarsgame.com/"> Contract Wars</a>
+			</div>
+		</div>
+	</div>
+	<script src="cw_calc.min.js"></script>
+</body>
+</html>
