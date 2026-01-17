@@ -1,6 +1,7 @@
 ﻿using System.Text.Json.Nodes;
 using Emulator.WebApi.Core.Attributes;
 using Emulator.WebApi.Services;
+using Emulator.WebApi.Utils;
 
 namespace Emulator.WebApi.Endpoints.User;
 
@@ -47,7 +48,13 @@ internal sealed class LoadProfile
         // this value is not used on client
         // for placeholder: add extra 30 seconds to trigger this request again after time is elapsed
 
-        jsonObject["data"]["contracts"]["timer_end"] = timeService.GetNowTimestamp() + 30;
+        const int SECONDS_IN_ONE_DAY = 24 * 60 * 60;
+
+        var now = timeService.GetNowTimestamp();
+        var todayStartedAt = TimeUtility.FloorTimestampSeconds(now, SECONDS_IN_ONE_DAY);
+        var tomorrowStartsAt = todayStartedAt + SECONDS_IN_ONE_DAY;
+
+        jsonObject["data"]["contracts"]["timer_end"] = tomorrowStartsAt;
 
         return Results.Ok(jsonObject);
     }
