@@ -43,8 +43,6 @@ app.UseHttpsRedirection();
 
 app.MapGet("/", () => "Hello World");
 
-app.MapJsonPlaceholderRoutes();
-app.MapExampleQueryDeserialization();
-app.MapExampleRequestDelegateHandlers(app.Services);
+app.MapEmulatedEndpoints(app.Services);
 
 app.Run();

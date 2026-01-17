@@ -15,14 +15,24 @@ internal class JsonPlaceholder
         _environment = environment;
     }
 
-    public IResult RespondWithJson(string filename)
+    public T Read<T>(string filename)
     {
         var path = Path.Combine(_environment.ContentRootPath, "json", filename + ".json");
 
+        if (!File.Exists(path))
+        {
+            throw new FileNotFoundException();
+        }
+
         var json = File.ReadAllText(path);
 
-        var jsonObject = JsonSerializer.Deserialize<JsonNode>(json, _jsonOptions);
+        var data = JsonSerializer.Deserialize<T>(json, _jsonOptions);
 
-        return Results.Ok(jsonObject);
+        return data;
+    }
+
+    public IResult RespondWithJson(string filename)
+    {
+        return Results.Ok(Read<JsonNode>(filename));
     }
 }

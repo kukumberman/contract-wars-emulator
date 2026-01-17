@@ -12,21 +12,19 @@ internal class RequestDelegateBuilder
         _requestDelegateFactoryOptions = requestDelegateFactoryOptions;
     }
 
-    public IReadOnlyDictionary<string, RequestDelegate> BuildDictionary(
-        IReadOnlyDictionary<string, Type> idToTypeMap
-    )
+    public IReadOnlyDictionary<Type, RequestDelegate> BuildDictionary(IReadOnlyList<Type> types)
     {
-        var dict = new Dictionary<string, RequestDelegate>();
+        var dict = new Dictionary<Type, RequestDelegate>();
 
-        foreach (var pair in idToTypeMap)
+        foreach (var type in types)
         {
-            dict.Add(pair.Key, CreateRequestDelegate(pair.Value));
+            dict.Add(type, CreateRequestDelegate(type));
         }
 
         return dict;
     }
 
-    private RequestDelegate CreateRequestDelegate(Type type)
+    public RequestDelegate CreateRequestDelegate(Type type)
     {
         var methodInfo = type.GetMethod("InvokeAsync", BindingFlags.Static | BindingFlags.Public);
 
@@ -44,6 +42,15 @@ internal class RequestDelegateBuilder
             .RequestDelegate;
 
         return requestDelegate;
+    }
+
+    public Func<HttpContext, Task<IResult>> CreateCallback(
+        string queryParamName,
+        IReadOnlyList<Type> types
+    )
+    {
+        var dict = BuildDictionary(types);
+        return EmulatedRouteHandler.Create(queryParamName, dict);
     }
 
     private static Type CreateDelegateType(MethodInfo method)

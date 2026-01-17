@@ -2,6 +2,7 @@
 
 public class Data
 {
+    // POST "/"
     public static readonly IReadOnlyDictionary<string, string> mapAction = new Dictionary<
         string,
         string
@@ -42,6 +43,7 @@ public class Data
         { "", "" },
     };
 
+    // POST "/adm.php"
     public static readonly IReadOnlyDictionary<string, string> mapPostQ = new Dictionary<
         string,
         string
@@ -60,6 +62,7 @@ public class Data
         { "", "" },
     };
 
+    // POST "/clans.php"
     public static readonly IReadOnlyDictionary<string, string> mapPostClans = new Dictionary<
         string,
         string
@@ -75,6 +78,7 @@ public class Data
         { "", "" },
     };
 
+    // GET "/adm.php"
     public static readonly IReadOnlyDictionary<string, string> mapGetQ = new Dictionary<
         string,
         string
