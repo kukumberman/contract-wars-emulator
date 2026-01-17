@@ -1,0 +1,12 @@
+{
+  "result": 0,
+  "cr_prize": -1,
+  "gp_prize": -1,
+  "sp_prize": 100,
+  "bg_prize": -1,
+  "permanent_weapon_id": -1,
+  "rent_weapon_id": -1,
+  "rent_weapon_days": -1,
+  "rent_skill": -1,
+  "rent_skill_days": -1
+}

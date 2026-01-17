@@ -195,3 +195,20 @@ internal sealed class UnlockWeapon_gp
         return Results.Ok(jsonObject);
     }
 }
+
+[MyEndpoint("promo")]
+internal sealed class ActivatePromo
+{
+    public static async Task<IResult> InvokeAsync(
+        string code,
+        ILogger<ActivatePromo> logger,
+        JsonPlaceholder jsonPlaceholder
+    )
+    {
+        logger.LogInformation("{code}", code);
+
+        var jsonObject = jsonPlaceholder.Read<JsonObject>("ActivatePromo");
+
+        return Results.Ok(jsonObject);
+    }
+}

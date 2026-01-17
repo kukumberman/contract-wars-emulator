@@ -108,6 +108,7 @@ internal static class EndpointExtensions
                         typeof(CarrierGUI_CarrierOverall),
                         typeof(UnlockWeapon_cr),
                         typeof(UnlockWeapon_gp),
+                        typeof(ActivatePromo),
                     }
                 )
             )
