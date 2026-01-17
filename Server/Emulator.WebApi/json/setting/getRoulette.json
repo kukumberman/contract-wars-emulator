@@ -1,7 +1,7 @@
 {
   "dailyCount": 3,
   "attemptCost": 15,
-  "blackDivisionCurrency": 1,
+  "blackDivisionCurrency": 2,
   "enabled": true,
   "rent": {
     "weapon": 6,

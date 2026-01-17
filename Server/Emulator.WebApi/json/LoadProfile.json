@@ -1,16 +1,16 @@
 {
   "data": {
     "social_id": "201227779",
-    "username": "Player",
-    "currentXP": 663696,
+    "username": "Pussy Destroyer",
+    "currentXP": 552585,
     "killCount": 10840,
     "deathCount": 2825,
     "winCount": 586,
     "lossCount": 36,
     "nickname_color": "FFFFFF",
-    "cr": 6657249,
-    "gp": 982,
-    "sp": 4,
+    "cr": 546138,
+    "gp": 71,
+    "sp": 1,
     "bg": 0,
     "sp_available": 10,
     "suitNameIndex": 1,
@@ -119,7 +119,7 @@
       },
       {
         "id": 10,
-        "unlocked": true,
+        "unlocked": false,
         "wtaskMax": 150,
         "repair_info": 0.74999856948853,
         "wtaskCurrent": 0,
@@ -127,7 +127,7 @@
       },
       {
         "id": 11,
-        "unlocked": true,
+        "unlocked": false,
         "wtaskMax": 150,
         "repair_info": 1.9500313997269,
         "wtaskCurrent": 70,
@@ -135,7 +135,7 @@
       },
       {
         "id": 12,
-        "unlocked": true,
+        "unlocked": false,
         "wtaskMax": 150,
         "repair_info": 0.89967906475067,
         "wtaskCurrent": 1,
@@ -203,7 +203,7 @@
       },
       {
         "id": 20,
-        "unlocked": true,
+        "unlocked": false,
         "wtaskMax": 150,
         "repair_info": 0,
         "wtaskCurrent": 0,
@@ -263,7 +263,7 @@
       },
       {
         "id": 27,
-        "unlocked": true,
+        "unlocked": false,
         "wtaskMax": 150,
         "repair_info": 0,
         "wtaskCurrent": 10,
@@ -432,7 +432,7 @@
       },
       {
         "id": 52,
-        "unlocked": false,
+        "unlocked": true,
         "repair_info": 0,
         "wtaskCurrent": 0,
         "market_amount": 296
@@ -459,7 +459,7 @@
       },
       {
         "id": 56,
-        "unlocked": true,
+        "unlocked": false,
         "repair_info": 0,
         "wtaskCurrent": 8,
         "market_amount": 274
@@ -1500,7 +1500,7 @@
       "loaderSettings": 0
     },
     "info0": {
-      "suitName": "1",
+      "suitName": "SET1",
       "chosenPistol": 50,
       "chosenGun": 77,
       "WtaskStates": [
@@ -1607,9 +1607,9 @@
       "unlocked": true
     },
     "info1": {
-      "suitName": "2",
-      "chosenPistol": 2,
-      "chosenGun": 11,
+      "suitName": "SET2",
+      "chosenPistol": 50,
+      "chosenGun": 52,
       "WtaskStates": [
         false,
         false,
@@ -1818,7 +1818,7 @@
         false,
         false
       ],
-      "unlocked": false
+      "unlocked": true
     },
     "info3": {
       "suitName": "SET4",
@@ -2052,7 +2052,7 @@
     "discount_id": 52,
     "voteInfo": [],
     "contracts": {
-      "user_id": "6526165",
+      "user_id": "2147483647",
       "easy_counter": 0,
       "normal_counter": 0,
       "hard_counter": 0,
