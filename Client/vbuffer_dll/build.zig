@@ -27,6 +27,7 @@ pub fn build(b: *std.Build) void {
         }),
     });
 
+    dll.linkSystemLibrary("kernel32");
     exe.linkLibrary(dll);
 
     b.installArtifact(dll);

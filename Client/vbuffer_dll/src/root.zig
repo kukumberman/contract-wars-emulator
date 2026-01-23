@@ -4,37 +4,22 @@ const builtin = @import("builtin");
 const windows = std.os.windows;
 const log = std.log.scoped(.zig_dll);
 
-const c = @cImport({
-    @cInclude("stdio.h");
-});
+const log_override = @import("log_override.zig");
+const native = @import("native.zig");
+const FileLogger = @import("FileLogger.zig").FileLogger;
 
-var stdout: ?*c.FILE = null;
-var stderr: ?*c.FILE = null;
+pub const std_options: std.Options = .{
+    .logFn = log_override.myLogFn,
+};
 
-fn redirectLogging(allocator: std.mem.Allocator) !void {
-    stdout = c.__acrt_iob_func(c.STDOUT_FILENO);
-    stderr = c.__acrt_iob_func(c.STDERR_FILENO);
-
-    std.debug.assert(stdout != null);
-    std.debug.assert(stderr != null);
-
+fn redirectLogging(allocator: std.mem.Allocator) ![]u8 {
     const exe_path = try std.fs.selfExePathAlloc(allocator);
     defer allocator.free(exe_path);
 
     const exe_dir = std.fs.path.dirnameWindows(exe_path).?;
 
     const log_file_abs_path = try std.fs.path.joinZ(allocator, &.{ exe_dir, "zig_dll.log" });
-    defer allocator.free(log_file_abs_path);
-
-    log.info("[+] redirectLogging: {s}", .{log_file_abs_path});
-
-    _ = c.freopen(log_file_abs_path, "w", stderr);
-}
-
-fn restoreLogging() void {
-    _ = c.freopen("CONOUT$", "w", stderr);
-
-    log.info("[+] restoreLogging", .{});
+    return log_file_abs_path;
 }
 
 fn makeRequest(url: []const u8, method: std.http.Method) !void {
@@ -88,13 +73,25 @@ fn makeRequestRandomUrl(allocator: std.mem.Allocator) !void {
     try makeRequest(random_url, .GET);
 }
 
-pub export fn Load(Argument1: [*:0]const u16) callconv(.c) u8 {
+pub export fn Load(Argument1: [*:0]const u16) callconv(.c) windows.BOOLEAN {
     const allocator = std.heap.page_allocator;
+
+    native.OutputDebugStringA("zig_dll start");
+
+    const log_file_abs_path = redirectLogging(allocator) catch return windows.FALSE;
+    defer allocator.free(log_file_abs_path);
+
+    const logger = FileLogger.init(log_file_abs_path);
+    log_override.setupLogger(logger);
+
+    log.info("[+] redirectLogging: {s}", .{log_file_abs_path});
+
+    log.info("std.options.logFn is default: {any}", .{
+        std.options.logFn == std.log.defaultLog,
+    });
 
     const argument_utf8 = std.unicode.utf16LeToUtf8Alloc(allocator, std.mem.span(Argument1)) catch return windows.FALSE;
     defer allocator.free(argument_utf8);
-
-    redirectLogging(allocator) catch return windows.FALSE;
 
     const now = std.time.timestamp();
     log.info("timestamp: {d}", .{now});
@@ -103,9 +100,18 @@ pub export fn Load(Argument1: [*:0]const u16) callconv(.c) u8 {
 
     makeRequest("https://jsonplaceholder.typicode.com/todos/1", .GET) catch {};
 
-    restoreLogging();
-
     makeRequestRandomUrl(allocator) catch {};
+
+    if (std.fmt.allocPrint(
+        allocator,
+        "http://127.0.0.1:5054/zig_dll?user_id={s}",
+        .{argument_utf8},
+    )) |report_url| {
+        defer allocator.free(report_url);
+        makeRequest(report_url, .GET) catch {};
+    } else |_| {}
+
+    native.OutputDebugStringA("zig_dll end");
 
     return windows.TRUE;
 }
