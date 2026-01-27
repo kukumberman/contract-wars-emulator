@@ -73,16 +73,14 @@ fn makeRequestRandomUrl(allocator: std.mem.Allocator) !void {
     try makeRequest(random_url, .GET);
 }
 
-pub export fn Load(Argument1: [*:0]const u16) callconv(.c) windows.BOOLEAN {
+fn LoadInternal(Argument1: [*:0]const u16) !void {
     const allocator = std.heap.page_allocator;
 
-    native.OutputDebugStringA("zig_dll start");
-
-    const log_file_abs_path = redirectLogging(allocator) catch return windows.FALSE;
+    const log_file_abs_path = try redirectLogging(allocator);
     defer allocator.free(log_file_abs_path);
 
-    const logger = FileLogger.init(log_file_abs_path);
-    log_override.setupLogger(logger);
+    var logger = FileLogger.init(log_file_abs_path);
+    log_override.setupLogger(&logger);
 
     log.info("[+] redirectLogging: {s}", .{log_file_abs_path});
 
@@ -90,33 +88,50 @@ pub export fn Load(Argument1: [*:0]const u16) callconv(.c) windows.BOOLEAN {
         std.options.logFn == std.log.defaultLog,
     });
 
-    const argument_utf8 = std.unicode.utf16LeToUtf8Alloc(allocator, std.mem.span(Argument1)) catch return windows.FALSE;
+    const argument_utf8 = try std.unicode.utf16LeToUtf8Alloc(allocator, std.mem.span(Argument1));
     defer allocator.free(argument_utf8);
 
     const now = std.time.timestamp();
     log.info("timestamp: {d}", .{now});
 
-    log.info("'Load' called with string argument: '{s}'", .{argument_utf8});
+    log.info("'LoadInternal' called with string argument: '{s}'", .{argument_utf8});
 
-    makeRequest("https://jsonplaceholder.typicode.com/todos/1", .GET) catch {};
+    try makeRequest("https://jsonplaceholder.typicode.com/todos/1", .GET);
 
-    makeRequestRandomUrl(allocator) catch {};
+    try makeRequestRandomUrl(allocator);
 
-    if (std.fmt.allocPrint(
+    const report_url = try std.fmt.allocPrint(
         allocator,
         "http://127.0.0.1:5054/zig_dll?user_id={s}",
         .{argument_utf8},
-    )) |report_url| {
-        defer allocator.free(report_url);
-        makeRequest(report_url, .GET) catch {};
-    } else |_| {}
+    );
+    defer allocator.free(report_url);
 
-    native.OutputDebugStringA("zig_dll end");
-
-    return windows.TRUE;
+    try makeRequest(report_url, .GET);
 }
 
-pub export fn add(a: i32, b: i32) i32 {
+export fn Load(Argument1: windows.LPCWSTR) callconv(.c) windows.BOOLEAN {
+    native.OutputDebugStringA("zig_dll start");
+
+    defer native.OutputDebugStringA("zig_dll end");
+
+    if (LoadInternal(Argument1)) {
+        native.OutputDebugStringA("[+] LoadInternal");
+
+        return windows.TRUE;
+    } else |err| {
+        // UnknownHostName
+        // ConnectionRefused
+
+        const error_name: [:0]const u8 = @errorName(err);
+        native.OutputDebugStringA("[-] LoadInternal failed with error:");
+        native.OutputDebugStringA(error_name);
+
+        return windows.FALSE;
+    }
+}
+
+export fn add(a: i32, b: i32) i32 {
     return a + b;
 }
 

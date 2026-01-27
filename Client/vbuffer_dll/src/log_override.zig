@@ -3,11 +3,11 @@ const std = @import("std");
 const native = @import("native.zig");
 const FileLogger = @import("FileLogger.zig").FileLogger;
 
-var maybeLogger: ?FileLogger = null;
+var maybeLogger: ?*FileLogger = null;
 
-pub fn setupLogger(logger: FileLogger) void {
+pub fn setupLogger(logger: *FileLogger) void {
     maybeLogger = logger;
-    if (maybeLogger) |*ptr| {
+    if (maybeLogger) |ptr| {
         ptr.clearLog() catch {};
     }
 }
@@ -29,7 +29,7 @@ pub fn myLogFn(
 
     native.OutputDebugStringA(message);
 
-    if (maybeLogger) |*logger| {
+    if (maybeLogger) |logger| {
         logger.logToFile(message) catch |err| {
             const error_name: [:0]const u8 = @errorName(err);
             native.OutputDebugStringA("logger.logToFile");

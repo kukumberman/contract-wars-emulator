@@ -9,14 +9,14 @@ pub const FileLogger = struct {
         };
     }
 
-    pub fn clearLog(self: *FileLogger) !void {
+    pub fn clearLog(self: FileLogger) !void {
         const file = try std.fs.createFileAbsolute(self.path, .{ .truncate = true });
         defer file.close();
 
         try file.writeAll("");
     }
 
-    pub fn logToFile(self: *FileLogger, message: []const u8) !void {
+    pub fn logToFile(self: FileLogger, message: []const u8) !void {
         const file = try std.fs.createFileAbsolute(self.path, .{ .truncate = false });
         defer file.close();
 
