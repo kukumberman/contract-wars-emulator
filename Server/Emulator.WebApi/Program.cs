@@ -1,5 +1,7 @@
 using Emulator.WebApi;
+using Emulator.WebApi.Extensions;
 using Emulator.WebApi.Services;
+using Microsoft.Extensions.FileProviders;
 using Scalar.AspNetCore;
 using Serilog;
 using Serilog.Formatting.Compact;
@@ -42,6 +44,17 @@ if (app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 
 app.MapGet("/", () => "Hello World");
+
+app.UseProtectedStaticFiles(
+    new StaticFileOptions
+    {
+        FileProvider = new PhysicalFileProvider(
+            Path.Combine(builder.Environment.WebRootPath, "static_protected")
+        ),
+        RequestPath = new PathString("/static_protected"),
+    },
+    new PathString("/list_static_protected")
+);
 
 app.MapEmulatedEndpoints(app.Services);
 
