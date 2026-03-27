@@ -1,0 +1,2 @@
+// official server also responds with status 200 even if credendials not valid
+{"result":1001,"error":"wrong password or email","data":false,"ss":"none"}
