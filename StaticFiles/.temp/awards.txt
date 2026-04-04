@@ -1,0 +1,121 @@
+# This file was generated with following arguments:
+# ['.\\generate_curl_bat.py', 'D:/gw-01', '--dir', '.', '--out', 'awards.txt', '--cdn', 'http://gw-01.contractwarsgame.com']
+# {"base_directory": "D:/gw-01", "out": "awards.txt", "dir": ".", "cdn": "http://gw-01.contractwarsgame.com"}
+
+# Found 36 files
+
+# Usage:
+# `curl -K urls.txt`
+# or
+# `curl --config urls.txt`
+
+create-dirs
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_alphatester.png"
+output = "files/awards/pin_alphatester.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_appretitation.png"
+output = "files/awards/pin_appretitation.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_bd.png"
+output = "files/awards/pin_bd.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_betatester.png"
+output = "files/awards/pin_betatester.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_developer.png"
+output = "files/awards/pin_developer.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top1.png"
+output = "files/awards/pin_s2_top1.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top10.png"
+output = "files/awards/pin_s2_top10.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top100.png"
+output = "files/awards/pin_s2_top100.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top100hc.png"
+output = "files/awards/pin_s2_top100hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top10hc.png"
+output = "files/awards/pin_s2_top10hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top1hc.png"
+output = "files/awards/pin_s2_top1hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top2.png"
+output = "files/awards/pin_s2_top2.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top2hc.png"
+output = "files/awards/pin_s2_top2hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top3.png"
+output = "files/awards/pin_s2_top3.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top300.png"
+output = "files/awards/pin_s2_top300.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top300hc.png"
+output = "files/awards/pin_s2_top300hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top3hc.png"
+output = "files/awards/pin_s2_top3hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top50.png"
+output = "files/awards/pin_s2_top50.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_s2_top50hc.png"
+output = "files/awards/pin_s2_top50hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top1.png"
+output = "files/awards/pin_top1.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top10.png"
+output = "files/awards/pin_top10.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top100.png"
+output = "files/awards/pin_top100.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top100hc.png"
+output = "files/awards/pin_top100hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top10hc.png"
+output = "files/awards/pin_top10hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top1hc.png"
+output = "files/awards/pin_top1hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top2.png"
+output = "files/awards/pin_top2.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top2hc.png"
+output = "files/awards/pin_top2hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top3.png"
+output = "files/awards/pin_top3.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top300.png"
+output = "files/awards/pin_top300.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top300hc.png"
+output = "files/awards/pin_top300hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top3hc.png"
+output = "files/awards/pin_top3hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top50.png"
+output = "files/awards/pin_top50.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/pin_top50hc.png"
+output = "files/awards/pin_top50hc.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/test-2017-bronze.png"
+output = "files/awards/test-2017-bronze.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/test-2017-gold.png"
+output = "files/awards/test-2017-gold.png"
+
+url = "http://gw-01.contractwarsgame.com/files/awards/test-2017-silver.png"
+output = "files/awards/test-2017-silver.png"
+
